@@ -142,9 +142,9 @@ contact: https://docs.hdc.ntnu.no/about/contact/
       Trust is a hard currency in sensitive data science. <br /> HUNT Cloud holds third-party verified certificates for renowned ISO standards.
     </div>
       <div class="hc-cards">
-        <CardElement title="Quality" image="/img/QualitySysCert_ISO9001_col.png" href="" text="Our quality management system provides predictable and high-quality services."/>
-        <CardElement title="Security" image="/img/ISO_IEC_27001_WEO_27701_col.png" href="" text="Our information security management system provides an extensive list of controls to protect your activities."/>
-        <CardElement title="Privacy" image="/img/ISO_IEC_27001_WEO_27701_col.png" href="" text="Our privacy information management system provides a global framework to protect the personal data under your control."/>
+        <CardElement title="Quality" image="/img/sbcert-iso9001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our quality management system provides predictable and high-quality services."/>
+        <CardElement title="Security" image="/img/sbcert-iso27001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our information security management system provides an extensive list of controls to protect your activities."/>
+        <CardElement title="Privacy" image="/img/sbcert-iso27701.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our privacy information management system provides a global framework to protect the personal data under your control."/>
       </div>
     </div>
   </div>
