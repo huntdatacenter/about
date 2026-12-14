@@ -139,7 +139,7 @@ contact: https://docs.hdc.ntnu.no/about/contact/
         High trust
       </div>
     <div class="hc-new-subtitle">
-      Trust is a hard currency in sensitive data science. <br /> HUNT Cloud holds third-party verified certificates for renowned ISO standards.
+      Trust is the hard currency in sensitive data science. <br /> HUNT Cloud holds third-party verified certificates for renowned ISO standards.
     </div>
       <div class="hc-cards">
         <CardElement title="Quality" image="/img/sbcert-iso9001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our quality management system provides predictable and high-quality services."/>
