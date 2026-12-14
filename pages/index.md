@@ -79,7 +79,7 @@ contact: https://docs.hdc.ntnu.no/about/contact/
         Reliable storage
       </div>
     <div class="hc-new-subtitle">
-      Data is the precious raw material in high-impact science. <br /> Take good care of it and make it shine in HUNT Cloud.
+      Data is a precious raw material in high-impact science. <br /> Take good care of it and make it shine in HUNT Cloud.
     </div>
       <div class="hc-cards">
         <CardElement title="Activate data" image="/img/key_square.png" href="" text="Access to relevant and interesting data is key to high-impact data science. We work alongside your scientific administrators to ensure required trust from data holders to enable as much data as possible for your experiments."/>
