@@ -127,12 +127,16 @@ export default {
 }
 
 @media (max-width: 719px) {
-  .gallery-category-image {
-    max-height: 120px;
+  .gallery-category-image-wrapper {
+    height: auto;
+    min-height: unset;
+    padding: 16px;
   }
 
-  .gallery-category-image-wrapper {
-    min-height: 150px;
+  .gallery-category-image {
+    max-height: 260px;
+    width: 100%;
+    height: auto;
   }
 
   .gallery-category-card:hover {
