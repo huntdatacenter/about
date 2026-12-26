@@ -22,7 +22,7 @@ contact: https://docs.hdc.ntnu.no/contact
       Freedom to explore sensitive data <br /> within a trustworthy framework
     </div>
     <div class="hc-new-subtitle">
-      Explore, collaborate, and create while your data is secured within a flexible <br /> and ISO-certified academic cloud environment in Norway.
+      Explore, collaborate, and create while your data is secured in a «tailored-for-science» <br /> and ISO-certified academic cloud environment in Norway.
     </div>
     <div class="hc-cta">
       <ContactDialog title="Contact us" subject="Information about HUNT Cloud" size="x-large" elevation="4" />
@@ -142,9 +142,9 @@ contact: https://docs.hdc.ntnu.no/contact
       Trust is the hard currency in sensitive data science. <br /> HUNT Cloud holds third-party verified certificates for renowned ISO standards.
     </div>
       <div class="hc-cards">
-        <CardElement title="Quality" image="/img/sbcert-iso9001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our quality management system provides predictable and high-quality services."/>
-        <CardElement title="Security" image="/img/sbcert-iso27001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our information security management system provides an extensive list of controls to protect your activities."/>
-        <CardElement title="Privacy" image="/img/sbcert-iso27701.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our privacy information management system provides a global framework to protect the personal data under your control."/>
+        <CardElement title="ISO 9001" image="/img/sbcert-iso9001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our certified quality management system provides predictable and high-quality services."/>
+        <CardElement title="ISO 27001" image="/img/sbcert-iso27001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our certified information security management system provides an extensive list of controls to protect your activities."/>
+        <CardElement title="ISO 27701" image="/img/sbcert-iso27701.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our certified privacy information management system provides a global framework to protect the personal data under your control."/>
       </div>
     </div>
   </div>
