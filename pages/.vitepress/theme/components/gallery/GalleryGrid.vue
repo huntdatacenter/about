@@ -1,0 +1,180 @@
+<script lang="ts">
+import artworksData from "../../../../gallery/data/artworks.json"
+
+interface Artwork {
+  id: string
+  artworkId: string
+  title: string
+  category: string
+  subcategory: string
+  description: string
+  creator: string
+  license: string
+  year: string
+  version: string
+  tags: string[]
+  thumbnail: string
+  sizes: {
+    full: string
+    medium: string
+    small: string
+    xsmall: string
+  }
+}
+
+const subcategoryIngresses: Record<string, string> = {
+  Characters:
+    "People and personalities that bring data science to life. These illustrations capture the human elements of research: curiosity, guidance, emotion, and collaboration.",
+  Objects:
+    "Tools, artifacts, and symbols that represent concepts in data science. From keys and compasses to bottles and cakes, these images give abstract ideas a tangible form.",
+  Scenery:
+    "Landscapes and environments that set the stage for scientific exploration. Floating islands, portals, and mythical places where data science adventures unfold.",
+}
+
+export default {
+  props: {
+    category: {
+      type: String,
+      required: true,
+    },
+  },
+  data() {
+    return {
+      activeFilter: "All" as string,
+      shuffled: false,
+      shuffledList: [] as Artwork[],
+    }
+  },
+  mounted() {
+    const list = (artworksData.artworks as Artwork[]).filter(
+      (a) => a.category === this.category
+    )
+    // Fisher–Yates shuffle
+    for (let i = list.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1))
+      ;[list[i], list[j]] = [list[j], list[i]]
+    }
+    this.shuffledList = list
+    this.shuffled = true
+  },
+  computed: {
+    filteredArtworks(): Artwork[] {
+      const source = this.shuffled ? this.shuffledList : (artworksData.artworks as Artwork[]).filter((a) => a.category === this.category)
+      let list = source
+      if (this.activeFilter !== "All") {
+        list = list.filter((a) => a.subcategory === this.activeFilter)
+      }
+      return list
+    },
+    subcategories(): string[] {
+      const cats = new Set(
+        (artworksData.artworks as Artwork[])
+          .filter((a) => a.category === this.category)
+          .map((a) => a.subcategory)
+      )
+      return ["All", ...Array.from(cats).sort()]
+    },
+    totalCount(): number {
+      return (artworksData.artworks as Artwork[]).filter(
+        (a) => a.category === this.category
+      ).length
+    },
+    activeIngress(): string {
+      return subcategoryIngresses[this.activeFilter] || ""
+    },
+  },
+  methods: {
+    setFilter(filter: string) {
+      this.activeFilter = filter
+    },
+  },
+}
+</script>
+
+<template>
+  <div>
+    <div class="gallery-filters">
+      <v-chip
+        v-for="cat in subcategories"
+        :key="cat"
+        :variant="activeFilter === cat ? 'flat' : 'outlined'"
+        :color="activeFilter === cat ? '#00509e' : ''"
+        size="small"
+        class="gallery-filter-chip"
+        @click="setFilter(cat)"
+      >
+        {{ cat }}
+      </v-chip>
+      <span class="gallery-count">{{ filteredArtworks.length }} of {{ totalCount }}</span>
+    </div>
+
+    <div v-if="activeIngress" class="gallery-ingress">
+      <p>{{ activeIngress }}</p>
+    </div>
+
+    <v-row>
+      <GalleryCard
+        v-for="artwork in filteredArtworks"
+        :key="artwork.id"
+        :artwork="artwork"
+      />
+    </v-row>
+
+    <div v-if="filteredArtworks.length === 0" class="gallery-empty">
+      <v-icon icon="mdi-image-off" size="64" color="#ccc" class="mb-4"></v-icon>
+      <p>No artworks match the selected filter.</p>
+      <v-btn variant="text" color="#00509e" @click="setFilter('All')">Show all</v-btn>
+    </div>
+  </div>
+</template>
+
+<style scoped>
+.gallery-filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 24px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+
+.gallery-filter-chip {
+  cursor: pointer;
+  font-size: 0.82rem;
+  font-weight: 500;
+}
+
+.gallery-count {
+  font-size: 0.85rem;
+  color: var(--vp-c-text-3);
+  font-weight: 300;
+  margin-left: auto;
+}
+
+.gallery-ingress {
+  margin-bottom: 24px;
+  padding: 16px 20px;
+  background: var(--vp-c-bg);
+  border-radius: 12px;
+  border-left: 4px solid var(--ntnu-blue);
+}
+
+.gallery-ingress p {
+  margin: 0;
+  color: var(--vp-c-text-2);
+  font-size: 0.95rem;
+  line-height: 1.6;
+}
+
+.gallery-empty {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.gallery-empty p {
+  color: var(--vp-c-text-3);
+  font-size: 1.05rem;
+  margin-bottom: 16px;
+}
+</style>

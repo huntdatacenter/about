@@ -2,7 +2,7 @@
 title: Careers
 layout: page
 sidebar: false
-contact: https://docs.hdc.ntnu.no/about/contact/
+contact: https://docs.hdc.ntnu.no/contact
 ---
 
 <!-- <script setup></script> -->

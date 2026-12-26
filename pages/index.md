@@ -2,7 +2,7 @@
 title: Welcome
 layout: page
 sidebar: false
-contact: https://docs.hdc.ntnu.no/about/contact/
+contact: https://docs.hdc.ntnu.no/contact
 ---
 
 <!-- <script setup></script> -->
@@ -278,14 +278,14 @@ contact: https://docs.hdc.ntnu.no/about/contact/
   <div class="hc-block-gray hc-new-section">
     <div class="hc-block-container">
       <div class="hc-new-title">
-        At the intersection of technology and art
+        <a href="/gallery/">Our gallery</a>
       </div>
-    <div class="hc-new-subtitle">
-      We believe in the power of combining ideas from the liberal arts and humanities with technology and biomedical science, to advance dialogues and knowledge from sensitive data.
-    </div>
+      <div class="hc-new-subtitle">
+        <a href="/gallery/">Magic happens in the intersection of technology and art. We believe in the power of combining ideas from the liberal arts and humanities with technology and biomedical science, to advance dialogues and knowledge from sensitive data.</a>
+      </div>
       <div class="hc-cards">
-        <CardElement title="Illustrations" image="/img/soria-moria2_500px.jpg" href="https://docs.hdc.ntnu.no/about/illustrations/" text="The world of data science is filled with abstract ideas. We make our own illustrations to bring these ideas into practical forms to ease dialogues and strengthen cooperation."/>
-        <CardElement title="Video interviews" image="/img/youtube_500px.png" href="https://www.youtube.com/@HUNTCloud" text="There are so many great ideas out there. We aim to bring together perspectives that explore the intersections of knowledge, collaboration and creativity to advance knowledge from sensitive data."/>
+        <CardElement title="Illustrations" image="/img/soria-moria2_500px.jpg" href="/gallery/illustrations/" text="The world of data science is filled with abstract ideas. We make our own illustrations to bring these ideas into practical forms to ease dialogues and strengthen cooperation."/>
+        <CardElement title="Video interviews" image="/img/youtube_500px.png" href="/gallery/videos/" text="There are so many great ideas out there. We aim to bring together perspectives that explore the intersections of knowledge, collaboration and creativity to advance knowledge from sensitive data."/>
       </div>
     </div>
   </div>
