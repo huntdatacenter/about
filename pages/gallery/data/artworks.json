@@ -1,0 +1,648 @@
+{
+  "artworks": [
+    {
+      "id": "that-feeling",
+      "artworkId": "hcc-artwork1",
+      "title": "That feeling",
+      "category": "Illustrations",
+      "subcategory": "Characters",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2021",
+      "version": "1.0",
+      "tags": [
+        "character",
+        "feeling"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_that-feeling_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_xsmall.jpg"
+      },
+      "related": [
+        { "id": "bottle-of-knowledge", "note": "Knowledge fuels the feelings that drive scientific curiosity." },
+        { "id": "bottles-of-data", "note": "Data is the raw material that feeds our scientific feelings." },
+        { "id": "keys-in-stock", "note": "When ready-made keys turn data exploration into pure joy." },
+        { "id": "computational-power", "note": "That rush when your computations finally unlock the answers." },
+        { "id": "the-portal", "note": "That feeling when you step through the portal into new discoveries." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "explore-the-new-world",
+      "artworkId": "hcc-artwork2",
+      "title": "Explore the new world",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "Imagine a new world. Kind of familiar, kind of different. Where digital laboratories are built on floating islands. Where you are the explorer, and the sky holds no limit. Welcome to HUNT Cloud.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2022",
+      "version": "1.1",
+      "usage": [
+        "We use this image to illustrate that, we see our scientists as explorers:",
+        "Their new world looks kind of familiar (grass, trees, clouds) and kind of different (floating islands, pink clouds, day/night sky at the same time). Both scientists, scientific coordinators and scientific leaders should expect to spend some time to know their new world well.",
+        "We see data spaces as floating islands up in the sky, and that getting a new data space is for us a bit like getting your own island. This is the place where you establish and organize your labs and scientific activities.",
+        "We see labs as buildings on the floating islands. You can have one to many such buildings (labs) on your data space.",
+        "Ideas travel between labs and data spaces with a little help from scientific coordinators and our cloud community (illustrated with flower seeds in the lower left corner)."
+      ],
+      "tags": [
+        "scenery",
+        "explore",
+        "new-world"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-the-new-world_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-new-world_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-new-world_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-new-world_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-new-world_xsmall.jpg"
+      },
+      "related": [
+        { "id": "explore-the-unknown", "note": "Deeper into the unknown corners of science." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "explore-the-unknown",
+      "artworkId": "hcc-artwork3",
+      "title": "Explore the unknown",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "scenery",
+        "explore",
+        "unknown"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-the-unknown_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_xsmall.jpg"
+      },
+      "related": [
+        { "id": "explore-the-new-world", "note": "First steps into a new world waiting to be explored." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "here-be-dragons",
+      "artworkId": "hcc-artwork4",
+      "title": "Here be dragons",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.1",
+      "tags": [
+        "scenery",
+        "dragons"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_here-be-dragons_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_xsmall.jpg"
+      },
+      "related": [
+        { "id": "tree-of-knowledge", "note": "Guardians of the ancient knowledge hidden in our data." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "tree-of-knowledge",
+      "artworkId": "hcc-artwork5",
+      "title": "Tree of knowledge",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.1",
+      "tags": [
+        "scenery",
+        "knowledge",
+        "tree"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_tree-of-knowledge_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_xsmall.jpg"
+      },
+      "related": [
+        { "id": "here-be-dragons", "note": "Mythical creatures that guard the deepest roots of knowledge." },
+        { "id": "senior-guidance", "note": "Experienced mentors who cultivate the roots of knowledge." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "the-portal",
+      "artworkId": "hcc-artwork6",
+      "title": "The portal",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "scenery",
+        "portal"
+      ],
+      "usage": [
+        "VPN access to HUNT Cloud require a unique certificate (stone)."
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_the-portal_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_xsmall.jpg"
+      },
+      "related": [
+        { "id": "that-feeling", "note": "Holding tight on the magic stone that let you into the fascinating world of data science." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "tactical-development",
+      "artworkId": "hcc-artwork7",
+      "title": "Tactical development",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "development",
+        "tactical"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_tactical-development_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-development_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-development_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-development_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-development_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "the-keymakers",
+      "artworkId": "hcc-artwork8",
+      "title": "The keymakers",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "High impact science is about exploring the unknown. You will meet previously unopened doors on these journeys. Unpicking the most difficult locks requires custom keys. These are often carefully crafted, blending wisdom from humanities, social sciences, technologies and administration. Helpers from these fields are your keymakers.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "usage": [
+        "We use this image to illustrate that,",
+        "high-impact science on sensitive data do often explore data and methods in new ways not previously done.",
+        "such innovative activities often will meet new challenges in legal, ethical and/or technological areas that have not been previously solved.",
+        "flow in such projects is often dependant on new or customized solutions in legal, ethical or technological areas.",
+        "other areas of humanities and social sciences such as language (e.g. choice of words) and writing (understandable across domains), art, history and cultural context (anthropology) and similar areas often are key to communicate new ideas in trustworthy ways to interested parties.",
+        "identifying and recruiting your team of helpers (keymakers) is essential to keep complex projects moving.",
+        "we see scientific coordinators as the driving force and orchestrators of the custom keymaking process."
+      ],
+      "tags": [
+        "objects",
+        "keys",
+        "keymakers"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_the-keymakers_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-keymakers_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-keymakers_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-keymakers_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-keymakers_xsmall.jpg"
+      },
+      "related": [
+        { "id": "keys-in-stock", "note": "Many keys have already been crafted for known doors and are ready to be used." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "keys-in-stock",
+      "artworkId": "hcc-artwork9",
+      "title": "Keys in stock",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "Luckily, many keys are already available in stock and ready to be picked up in HUNT Cloud. Collectively crafted for known doors. Caringly handed over so you can instantly advance your activities.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "usage": [
+        "We use this image to illustrate that,",
+        "solutions to common problems may already be available, for example agreed security measures for specific data providers, predefined agreement setups, machine learning equipment, software solutions and so forth.",
+        "we work hard to continously develop and evolve stock solutions together with our cloud community.",
+        "our goal is to make all stock solutions available to all users as soon as possible to elevate activities for as many of you as possible."
+      ],
+      "tags": [
+        "objects",
+        "keys",
+        "stock"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_keys-in-stock_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_keys-in-stock_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_keys-in-stock_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_keys-in-stock_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_keys-in-stock_xsmall.jpg"
+      },
+      "related": [
+        { "id": "the-keymakers", "note": "When you face a truly novel challenge, scientific administrators need to craft a custom key." },
+        { "id": "that-feeling", "note": "That satisfying feeling when the right key unlocks the door." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "a-fine-balance",
+      "artworkId": "hcc-artwork10",
+      "title": "A fine balance",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "balance"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_a-fine-balance_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "computational-power",
+      "artworkId": "hcc-artwork11",
+      "title": "Computational power",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "computational",
+        "power"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_computational-power_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_computational-power_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_computational-power_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_computational-power_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_computational-power_xsmall.jpg"
+      },
+      "related": [
+        { "id": "that-feeling", "note": "That electrifying feeling when your computations finally reveal the pattern." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "bottle-of-knowledge",
+      "artworkId": "hcc-artwork12",
+      "title": "Bottle of knowledge",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "Knowledge is the currency in science. This is what we seek with our explorations. It's derived from data. It's not oil nor gold, although it resembles some of the same characteristics. It's essential to keep it flowing as knowledge empowers both your personal career and our joint journey towards a better world.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "usage": [
+        "We use this image to illustrate:",
+        "that new knowledge is the goal of data explorations and what sensitive data scientists tirelessly seek.",
+        "that flow is essential in knowledge generation (we are using liquid metaphors).",
+        "that data is the raw material that goes into the production of knowledge.",
+        "that data differ qualitatively from oil and gold, for example in duration and monetization, although some are partly similar (needs refinements, end products holds high value)."
+      ],
+      "tags": [
+        "objects",
+        "knowledge",
+        "bottle"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_bottle-of-knowledge_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottle-of-knowledge_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottle-of-knowledge_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottle-of-knowledge_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottle-of-knowledge_xsmall.jpg"
+      },
+      "related": [
+        { "id": "bottles-of-data", "note": "A variation showing multiple bottles representing different datasets." },
+        { "id": "that-feeling", "note": "That feeling, when you finally managed to destill knowledge from your data." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "bottles-of-data",
+      "artworkId": "hcc-artwork13",
+      "title": "Bottles of data",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "data",
+        "bottles"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_bottles-of-data_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottles-of-data_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottles-of-data_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottles-of-data_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottles-of-data_xsmall.jpg"
+      },
+      "related": [
+        { "id": "bottle-of-knowledge", "note": "Knowledge is carefully distilled from data." },
+        { "id": "chest-for-data-transport", "note": "A sturdy chest built for securely shipping your data." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "chest-for-data-transport",
+      "artworkId": "hcc-artwork14",
+      "title": "Chest for data transport",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.1",
+      "tags": [
+        "objects",
+        "data",
+        "transport",
+        "chest"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_chest-for-data-transport_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_chest-for-data-transport_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_chest-for-data-transport_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_chest-for-data-transport_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_chest-for-data-transport_xsmall.jpg"
+      },
+      "related": [
+        { "id": "bottles-of-data", "note": "An alternative way to safely store and move data around." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "strategic-compass",
+      "artworkId": "hcc-artwork15",
+      "title": "Strategic compass",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "Trust enables science. Explorations in unknown terrain, often at a competitive pace, place great demands on trustworthy navigation. Ground your course over a solid moral and value-based compass, buckle up, and enjoy the ride!",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "compass",
+        "strategic"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_strategic-compass_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_xsmall.jpg"
+      },
+      "related": [
+        { "id": "senior-guidance", "note": "Experienced leaders who help you navigate with your compass." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "ten-year-anniversary-cake",
+      "artworkId": "hcc-artwork16",
+      "title": "Ten year anniversary cake",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "anniversary",
+        "cake"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_ten-year-anniversary-cake_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "waffle-dialogues",
+      "artworkId": "hcc-artwork24",
+      "title": "Waffle dialogues",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "waffle",
+        "dialogues"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_waffle-dialogues_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_waffle-dialogues_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_waffle-dialogues_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_waffle-dialogues_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_waffle-dialogues_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "senior-guidance",
+      "artworkId": "hcc-artwork25",
+      "title": "Senior guidance",
+      "category": "Illustrations",
+      "subcategory": "Characters",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "character",
+        "guidance"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_senior-guidance_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_senior-guidance_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_senior-guidance_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_senior-guidance_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_senior-guidance_xsmall.jpg"
+      },
+      "related": [
+        { "id": "strategic-compass", "note": "A moral compass to guide your scientific journey." },
+        { "id": "tree-of-knowledge", "note": "Seniors who help nurture the tree of knowledge in our data science garden." }
+      ],
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "guiding-lights",
+      "artworkId": "hcc-artwork26",
+      "title": "Guiding lights",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "A visual guide through the landscape of sensitive data. Guiding lights help illuminate the path for researchers, providing direction, support, and clarity as they navigate complex analytical terrains.",
+      "reflections": "",
+      "stories": [],
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "creatorLink": "/people/ingunn-ferstad",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "scenery",
+        "guiding",
+        "lights"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_guiding-lights_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_xsmall.jpg"
+      }
+    },
+    {
+      "id": "maiken-b-elvestad",
+      "artworkId": "hcc-photo1",
+      "title": "Maiken B. Elvestad",
+      "category": "Portraits",
+      "subcategory": "People behind the science",
+      "description": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris.",
+      "reflections": "",
+      "stories": [],
+      "creator": "Magdalena Duda, HUNT Cloud",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2026",
+      "version": "1.0",
+      "tags": [
+        "people-behind-the-science",
+        "portrait"
+      ],
+      "thumbnail": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png",
+      "sizes": {
+        "full": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png",
+        "medium": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png",
+        "small": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png",
+        "xsmall": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png"
+      },
+      "creatorLink": "/people/magdalena-duda"
+    },
+    {
+      "id": "bente-jacobsen",
+      "artworkId": "hcc-photo2",
+      "title": "Bente Jacobsen",
+      "category": "Portraits",
+      "subcategory": "People behind the science",
+      "description": "Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.",
+      "reflections": "",
+      "stories": [],
+      "creator": "Magdalena Duda, HUNT Cloud",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2026",
+      "version": "1.0",
+      "tags": [
+        "people-behind-the-science",
+        "portrait"
+      ],
+      "thumbnail": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png",
+      "sizes": {
+        "full": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png",
+        "medium": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png",
+        "small": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png",
+        "xsmall": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png"
+      },
+      "creatorLink": "/people/magdalena-duda"
+    }
+  ]
+}

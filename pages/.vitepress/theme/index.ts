@@ -29,6 +29,13 @@ import PostIcon from "./components/blog/PostIcon.vue"
 import Posts from "./components/blog/Posts.vue"
 import AuthorLayout from "./components/blog/AuthorLayout.vue"
 import GlossaryPanels from "./components/glossary/GlossaryPanels.vue"
+import GalleryCard from "./components/gallery/GalleryCard.vue"
+import GalleryGrid from "./components/gallery/GalleryGrid.vue"
+import GalleryCategoryCard from "./components/gallery/GalleryCategoryCard.vue"
+import GalleryLanding from "./components/gallery/GalleryLanding.vue"
+import GalleryIllustrations from "./components/gallery/GalleryIllustrations.vue"
+import GalleryVideos from "./components/gallery/GalleryVideos.vue"
+import GalleryArtworkDetail from "./components/gallery/GalleryArtworkDetail.vue"
 
 // 'vitepress/theme' == 'vitepress/dist/client/theme-default/components/VPButton.vue'
 import { VPButton } from "vitepress/theme"
@@ -104,5 +111,12 @@ export default {
     context.app.component("AuthorDetail", AuthorDetail)
     context.app.component("author", AuthorLayout)
     context.app.component("GlossaryPanels", GlossaryPanels)
+    context.app.component("GalleryCard", GalleryCard)
+    context.app.component("GalleryGrid", GalleryGrid)
+    context.app.component("GalleryCategoryCard", GalleryCategoryCard)
+    context.app.component("GalleryLanding", GalleryLanding)
+    context.app.component("GalleryIllustrations", GalleryIllustrations)
+    context.app.component("GalleryVideos", GalleryVideos)
+    context.app.component("GalleryArtworkDetail", GalleryArtworkDetail)
   },
 }

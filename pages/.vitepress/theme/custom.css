@@ -390,6 +390,20 @@ nav.v-pagination ul {
   line-height: 1.6;
 }
 
+/*
+ * Gallery section utilities
+ */
+
+.gallery-section-hero {
+  padding-top: 64px;
+  padding-bottom: 48px;
+}
+
+.gallery-section-blue {
+  padding-top: 48px;
+  padding-bottom: 48px;
+}
+
 .hc-new-subsection-text {
   color: rgb(0, 0, 0);
   text-align: left;

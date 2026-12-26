@@ -96,7 +96,7 @@ function navigationMenu() {
     {
       text: "About",
       items: [
-        { text: "Gallery", link: "/content/art/", activeMatch: "/content/art/" },
+        { text: "Gallery", link: "/gallery/", activeMatch: "/gallery/" },
         { text: "Team", link: "/en/about/about-us" },
         { text: "Careers", link: "/en/about/careers" },
         { text: "Glossary", link: "/en/about/glossary" },
