@@ -80,7 +80,8 @@ export default {
       ).length
     },
     activeIngress(): string {
-      return subcategoryIngresses[this.activeFilter] || ""
+      // Subcategory ingresses disabled for now
+      return ""
     },
   },
   methods: {
