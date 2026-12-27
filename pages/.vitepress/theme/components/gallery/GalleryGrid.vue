@@ -41,11 +41,22 @@ export default {
   data() {
     return {
       activeFilter: "All" as string,
+      activeTag: null as string | null,
       shuffled: false,
       shuffledList: [] as Artwork[],
     }
   },
   mounted() {
+    const params = new URLSearchParams(window.location.search)
+    const filter = params.get("filter")
+    if (filter) {
+      const match = this.subcategories.find(
+        (c: string) => c.toLowerCase() === filter.toLowerCase()
+      )
+      if (match) this.activeFilter = match
+    }
+    const tag = params.get("tag")
+    if (tag) this.activeTag = tag.toLowerCase()
     const list = (artworksData.artworks as Artwork[]).filter(
       (a) => a.category === this.category
     )
@@ -63,6 +74,11 @@ export default {
       let list = source
       if (this.activeFilter !== "All") {
         list = list.filter((a) => a.subcategory === this.activeFilter)
+      }
+      if (this.activeTag) {
+        list = list.filter(
+          (a) => a.tags && a.tags.some((t) => t.toLowerCase() === this.activeTag)
+        )
       }
       return list
     },
@@ -87,6 +103,35 @@ export default {
   methods: {
     setFilter(filter: string) {
       this.activeFilter = filter
+      this.syncUrl()
+    },
+    setTag(tag: string | null) {
+      this.activeTag = tag
+      this.syncUrl()
+    },
+    clearAll() {
+      this.activeFilter = "All"
+      this.activeTag = null
+      this.syncUrl()
+    },
+    syncUrl() {
+      const params = new URLSearchParams(window.location.search)
+      if (this.activeFilter !== "All") {
+        params.set("filter", this.activeFilter)
+      } else {
+        params.delete("filter")
+      }
+      if (this.activeTag) {
+        params.set("tag", this.activeTag)
+      } else {
+        params.delete("tag")
+      }
+      const qs = params.toString()
+      window.history.replaceState(
+        {},
+        "",
+        window.location.pathname + (qs ? `?${qs}` : "")
+      )
     },
   },
 }
@@ -106,6 +151,17 @@ export default {
       >
         {{ cat }}
       </v-chip>
+      <v-chip
+        v-if="activeTag"
+        size="small"
+        variant="tonal"
+        color="#00509e"
+        closable
+        class="gallery-filter-chip"
+        @click:close="setTag(null)"
+      >
+        tag: {{ activeTag }}
+      </v-chip>
       <span class="gallery-count">{{ filteredArtworks.length }} of {{ totalCount }}</span>
     </div>
 
@@ -124,7 +180,7 @@ export default {
     <div v-if="filteredArtworks.length === 0" class="gallery-empty">
       <v-icon icon="mdi-image-off" size="64" color="#ccc" class="mb-4"></v-icon>
       <p>No artworks match the selected filter.</p>
-      <v-btn variant="text" color="#00509e" @click="setFilter('All')">Show all</v-btn>
+      <v-btn variant="text" color="#00509e" @click="clearAll">Show all</v-btn>
     </div>
   </div>
 </template>
