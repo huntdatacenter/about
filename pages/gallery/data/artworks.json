@@ -87,12 +87,12 @@
         "explore",
         "unknown"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-the-unknown_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-your-true-north_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-unknown_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_xsmall.jpg"
       },
       "related": [
         { "id": "explore-the-new-world", "note": "First steps into a new world waiting to be explored." }
@@ -151,12 +151,12 @@
         "knowledge",
         "tree"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_tree-of-knowledge_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_nurture-knowledge_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_nurture-knowledge_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_nurture-knowledge_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_nurture-knowledge_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_nurture-knowledge_xsmall.jpg"
       },
       "related": [
         { "id": "here-be-dragons", "note": "Young scientists are expected to go out and explore the world, and then return to nurture the next generation." },
@@ -492,7 +492,7 @@
       "title": "Ten year anniversary cake",
       "category": "Illustrations",
       "subcategory": "Objects",
-      "description": "",
+      "description": "HUNT Cloud celebrated its 10th year of cloud services for sensitive data in 2023.",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
       "license": "CC BY-NC-ND 4.0",

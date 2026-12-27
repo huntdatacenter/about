@@ -204,9 +204,11 @@ export default {
         <v-chip
           v-for="tag in artwork.tags"
           :key="tag"
+          :href="'/gallery/illustrations/?tag=' + encodeURIComponent(tag)"
           size="small"
           variant="outlined"
           class="artwork-tag"
+          link
         >
           {{ tag }}
         </v-chip>
@@ -436,6 +438,7 @@ export default {
 
 .artwork-tag {
   font-size: 0.8rem;
+  text-decoration: none;
 }
 
 @media (max-width: 719px) {
