@@ -13,6 +13,7 @@ interface Artwork {
   category: string
   subcategory: string
   description: string
+  alt: string
   reflections: string
   stories: string[]
   creator: string
@@ -102,19 +103,26 @@ export default {
     <v-row>
       <v-col cols="12" lg="8" class="mx-auto">
         <div class="artwork-image-frame">
-          <v-img
-            :src="artwork.sizes.medium || artwork.sizes.full"
-            :alt="artwork.title"
-            class="artwork-image"
-            contain
-            aspect-ratio="1"
+          <a
+            :href="artwork.sizes.medium || artwork.sizes.full"
+            target="_blank"
+            class="artwork-image-link"
+            :title="artwork.alt || artwork.title"
           >
-            <template v-slot:placeholder>
-              <div class="artwork-image-placeholder">
-                <v-icon icon="mdi-image" size="48" color="#00509e" opacity="0.4"></v-icon>
-              </div>
-            </template>
-          </v-img>
+            <v-img
+              :src="artwork.sizes.medium || artwork.sizes.full"
+              :alt="artwork.alt || artwork.title"
+              class="artwork-image"
+              contain
+              aspect-ratio="1"
+            >
+              <template v-slot:placeholder>
+                <div class="artwork-image-placeholder">
+                  <v-icon icon="mdi-image" size="48" color="#00509e" opacity="0.4"></v-icon>
+                </div>
+              </template>
+            </v-img>
+          </a>
         </div>
       </v-col>
     </v-row>
@@ -270,6 +278,11 @@ export default {
   overflow: hidden;
   margin-bottom: 32px;
   border: 1px solid var(--vp-c-divider);
+}
+
+.artwork-image-link {
+  display: block;
+  cursor: pointer;
 }
 
 .artwork-image {
