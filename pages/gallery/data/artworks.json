@@ -673,6 +673,9 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_xsmall.jpg"
       },
+      "related": [
+        { "id": "lighthouse-in-the-sky", "note": "On the way to new knowledge." }
+      ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
@@ -704,6 +707,9 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_lighthouse-in-the-sky_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_lighthouse-in-the-sky_xsmall.jpg"
       },
+      "related": [
+        { "id": "soria-moria", "note": "On the way to new knowledge." }
+      ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
