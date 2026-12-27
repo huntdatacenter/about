@@ -680,6 +680,114 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "robot-neutral-blue",
+      "artworkId": "hcc-artwork32",
+      "title": "Robot neutral blue",
+      "category": "Illustrations",
+      "subcategory": "Characters",
+      "description": "",
+      "alt": "A small robot companion with a neutral expression and a cool blue glowing light bulb on its head, built from metal bands and screws",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "character",
+        "robot"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-neutral-blue_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "robot-sad",
+      "artworkId": "hcc-artwork33",
+      "title": "Robot sad",
+      "category": "Illustrations",
+      "subcategory": "Characters",
+      "description": "",
+      "alt": "A small robot companion looking down with a sad expression and a dim glowing light bulb on its head, built from metal bands and screws",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "character",
+        "robot"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-sad_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "robot-happy",
+      "artworkId": "hcc-artwork34",
+      "title": "Robot happy",
+      "category": "Illustrations",
+      "subcategory": "Characters",
+      "description": "",
+      "alt": "A small robot companion smiling with a warm yellow glowing light bulb on its head, built from metal bands and screws",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "character",
+        "robot"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-happy_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "robot-neutral-yellow",
+      "artworkId": "hcc-artwork38",
+      "title": "Robot neutral yellow",
+      "category": "Illustrations",
+      "subcategory": "Characters",
+      "description": "",
+      "alt": "A small robot companion with a calm expression and a soft yellow glowing light bulb on its head, built from metal bands and screws",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "character",
+        "robot"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-neutral-yellow_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "lighthouse-in-the-sky",
       "artworkId": "hcc-artwork30",
       "title": "Lighthouse in the sky",
