@@ -175,7 +175,7 @@ export default {
     <div v-if="hasUsage" class="artwork-detail-section">
       <h2 class="artwork-section-title">Our usage</h2>
       <div v-if="Array.isArray(artwork.usage) && artwork.usage.length > 0">
-        <p class="artwork-detail-description">{{ artwork.usage[0] }}</p>
+        <p class="artwork-usage-intro">{{ artwork.usage[0] }}</p>
         <ul v-if="artwork.usage.length > 1" class="artwork-usage-list">
           <li v-for="(item, index) in artwork.usage.slice(1)" :key="index" class="artwork-usage-item">{{ item }}</li>
         </ul>
@@ -406,6 +406,14 @@ export default {
 .artwork-download-btn:hover {
   background: rgba(0, 80, 158, 0.15);
   text-decoration: underline;
+}
+
+.artwork-usage-intro {
+  color: var(--vp-c-text-2);
+  font-size: 1rem;
+  line-height: 1.6;
+  font-weight: 400;
+  margin: 0 0 8px;
 }
 
 .artwork-usage-list {

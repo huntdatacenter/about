@@ -46,7 +46,7 @@
       "year": "2022",
       "version": "1.1",
       "usage": [
-        "We use this image to illustrate that, we see our scientists as explorers:",
+        "We use this artwork to illustrate that, we see our scientists as explorers:",
         "Their new world looks kind of familiar (grass, trees, clouds) and kind of different (floating islands, pink clouds, day/night sky at the same time). Both scientists, scientific coordinators and scientific leaders should expect to spend some time to know their new world well.",
         "We see data spaces as floating islands up in the sky, and that getting a new data space is for us a bit like getting your own island. This is the place where you establish and organize your labs and scientific activities.",
         "We see labs as buildings on the floating islands. You can have one to many such buildings (labs) on your data space.",
@@ -141,6 +141,11 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.1",
+      "usage": [
+        "We use this artwork to illustrate that,",
+        "experienced scientists are expected to nurture the next generation of young scientists and curious minds.",
+        "we all lean on a tree of knowledge that was planted long before us."
+      ],
       "tags": [
         "scenery",
         "knowledge",
@@ -154,7 +159,7 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_xsmall.jpg"
       },
       "related": [
-        { "id": "here-be-dragons", "note": "As a young scientist you are expected to go out and explore your new world." },
+        { "id": "here-be-dragons", "note": "Young scientists are expected to go out and explore the world, and then return to nurture the next generation." },
         { "id": "senior-guidance", "note": "Experienced mentors cultivate the roots of knowledge." }
       ],
       "stories": [],
@@ -232,7 +237,7 @@
       "year": "2023",
       "version": "1.0",
       "usage": [
-        "We use this image to illustrate that,",
+        "We use this artwork to illustrate that,",
         "high-impact science on sensitive data do often explore data and methods in new ways not previously done.",
         "such innovative activities often will meet new challenges in legal, ethical and/or technological areas that have not been previously solved.",
         "flow in such projects is often dependant on new or customized solutions in legal, ethical or technological areas.",
@@ -271,7 +276,7 @@
       "year": "2023",
       "version": "1.0",
       "usage": [
-        "We use this image to illustrate that,",
+        "We use this artwork to illustrate that,",
         "solutions to common problems may already be available, for example agreed security measures for specific data providers, predefined agreement setups, machine learning equipment, software solutions and so forth.",
         "we work hard to continously develop and evolve stock solutions together with our cloud community.",
         "our goal is to make all stock solutions available to all users as soon as possible to elevate activities for as many of you as possible."
@@ -364,7 +369,7 @@
       "year": "2023",
       "version": "1.0",
       "usage": [
-        "We use this image to illustrate:",
+        "We use this artwork to illustrate:",
         "that new knowledge is the goal of data explorations and what sensitive data scientists tirelessly seek.",
         "that flow is essential in knowledge generation (we are using liquid metaphors).",
         "that data is the raw material that goes into the production of knowledge.",
@@ -591,6 +596,33 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_xsmall.jpg"
       }
+    },
+    {
+      "id": "dream-big",
+      "artworkId": "hcc-artwork37",
+      "title": "Dream big",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2025",
+      "version": "1.0",
+      "tags": [
+        "scenery",
+        "dream",
+        "telescope"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_dream-big_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
     },
     {
       "id": "maiken-b-elvestad",
