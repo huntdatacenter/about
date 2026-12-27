@@ -625,6 +625,36 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "trust",
+      "artworkId": "hcc-artwork30",
+      "title": "Trust",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "A girl drifts through pink clouds on a flying boat, guided by a lighthouse in the sky radiating golden light",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "scenery",
+        "clouds",
+        "exploration",
+        "light",
+        "imagineering",
+        "hunt"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_trust_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_trust_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_trust_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_trust_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_trust_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "maiken-b-elvestad",
       "artworkId": "hcc-photo1",
       "title": "Maiken B. Elvestad",
