@@ -28,7 +28,7 @@
         { "id": "bottles-of-data", "note": "Data is the raw material that feeds our scientific feelings." },
         { "id": "keys-in-stock", "note": "When ready-made keys turn data exploration into pure joy." },
         { "id": "computational-power", "note": "That rush when your computations finally unlock the answers." },
-        { "id": "the-portal", "note": "That feeling when you step through the portal into new discoveries." }
+        { "id": "welcome", "note": "That feeling when you step through the portal into new discoveries." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -166,30 +166,33 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "the-portal",
+      "id": "welcome",
       "artworkId": "hcc-artwork6",
-      "title": "The portal",
+      "title": "Welcome",
       "category": "Illustrations",
       "subcategory": "Scenery",
-      "description": "",
+      "description": "A lone explorer girl stands before an ancient stone portal in the woods glowing with violet light",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
       "license": "CC BY-NC-ND 4.0",
-      "year": "2023",
+      "year": "2024",
       "version": "1.0",
       "tags": [
         "scenery",
-        "portal"
+        "portal",
+        "welcome",
+        "woods",
+        "exploration"
       ],
       "usage": [
         "VPN access to HUNT Cloud require a unique certificate (stone)."
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_the-portal_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_welcome_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-portal_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_welcome_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_welcome_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_welcome_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_welcome_xsmall.jpg"
       },
       "related": [
         { "id": "that-feeling", "note": "Holding tight on the magic stone that let you into the fascinating world of data science." }
