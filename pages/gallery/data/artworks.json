@@ -733,6 +733,9 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_xsmall.jpg"
       },
+      "related": [
+        { "id": "robot-happy" }
+      ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
@@ -760,6 +763,9 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_xsmall.jpg"
       },
+      "related": [
+        { "id": "robot-sad" }
+      ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
