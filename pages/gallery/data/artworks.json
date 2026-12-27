@@ -703,6 +703,9 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_xsmall.jpg"
       },
+      "related": [
+        { "id": "robot-neutral-yellow" }
+      ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
@@ -784,6 +787,9 @@
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_xsmall.jpg"
       },
+      "related": [
+        { "id": "robot-neutral-blue" }
+      ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
