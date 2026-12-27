@@ -545,7 +545,7 @@
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
-      "version": "1.2",
+      "version": "1.1",
       "tags": [
         "objects",
         "waffle",
@@ -644,6 +644,34 @@
         "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_medium.jpg",
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "soria-moria",
+      "artworkId": "hcc-artwork36",
+      "title": "Soria Moria",
+      "category": "Illustrations",
+      "subcategory": "Scenery",
+      "description": "",
+      "alt": "A young explorer stands in a grassy field with a floating robot companion, looking toward a golden castle glowing in the clouds in the distant view, surrounded by old gears overgrown with greenery",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2026",
+      "version": "1.0",
+      "tags": [
+        "scenery",
+        "exploration",
+        "soria-moria"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_soria-moria_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_xsmall.jpg"
       },
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
