@@ -32,6 +32,9 @@ export { data }
 async function load(): Promise<Post[]>
 async function load() {
   md = md || (await createMarkdownRenderer(process.cwd()))
+  // The content/posts/ folder is optional; an empty listing keeps the build
+  // (and the dormant blog components) working when the section is absent.
+  if (!fs.existsSync(dir)) return []
   return fs
     .readdirSync(dir)
     // Skip index.md (a section listing page) and any non-post file;

@@ -65,15 +65,15 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-new-world_xsmall.jpg"
       },
       "related": [
-        { "id": "explore-the-unknown", "note": "Deeper into the unknown corners of science." }
+        { "id": "explore-your-true-north", "note": "Deeper into the unknown corners of science." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "explore-the-unknown",
+      "id": "explore-your-true-north",
       "artworkId": "hcc-artwork3",
-      "title": "Explore the unknown",
+      "title": "Explore your true north",
       "category": "Illustrations",
       "subcategory": "Scenery",
       "description": "",
@@ -124,15 +124,15 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_xsmall.jpg"
       },
       "related": [
-        { "id": "tree-of-knowledge", "note": "Guardians of the ancient knowledge hidden in our data." }
+        { "id": "nurture-knowledge", "note": "Guardians of the ancient knowledge hidden in our data." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "tree-of-knowledge",
+      "id": "nurture-knowledge",
       "artworkId": "hcc-artwork5",
-      "title": "Tree of knowledge",
+      "title": "Nurture knowledge",
       "category": "Illustrations",
       "subcategory": "Scenery",
       "description": "",
@@ -154,8 +154,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tree-of-knowledge_xsmall.jpg"
       },
       "related": [
-        { "id": "here-be-dragons", "note": "Mythical creatures that guard the deepest roots of knowledge." },
-        { "id": "senior-guidance", "note": "Experienced mentors who cultivate the roots of knowledge." }
+        { "id": "here-be-dragons", "note": "As a young scientist you are expected to go out and explore your new world." },
+        { "id": "senior-guidance", "note": "Experienced mentors cultivate the roots of knowledge." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -560,14 +560,14 @@
       },
       "related": [
         { "id": "strategic-compass", "note": "A moral compass to guide your scientific journey." },
-        { "id": "tree-of-knowledge", "note": "Seniors who help nurture the tree of knowledge in our data science garden." }
+        { "id": "nurture-knowledge", "note": "Seniors who help nurture the tree of knowledge in our data science garden." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
       "id": "guiding-lights",
-      "artworkId": "hcc-artwork26",
+      "artworkId": "hcc-artwork31",
       "title": "Guiding lights",
       "category": "Illustrations",
       "subcategory": "Scenery",

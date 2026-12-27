@@ -123,11 +123,6 @@ function sidebarCommon() {
         { text: "Home", link: "/" },
         { text: "About us", link: "/en/about/about-us" },
         { text: "Careers", link: "/en/about/careers" },
-        {
-          text: "Content",
-          link: "/content/",
-          activeMatch: "/content/",
-        },
       ],
     },
   ]
