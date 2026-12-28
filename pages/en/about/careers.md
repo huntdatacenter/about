@@ -80,7 +80,7 @@ contact: https://docs.hdc.ntnu.no/contact
     <div class="hc-block-container">
       <div class="hc-container-subtitle">
         <strong>Current openings</strong>
-        <br><br><a href="https://docs.hdc.ntnu.no/do-science/contact/">We do not have any current job openings. <br><br>Feel free to contact us if you would like to be notified when new positions become available.</a>
+        <br><br><a href="https://docs.hdc.ntnu.no/contact">We do not have any current job openings. <br><br>Feel free to contact us if you would like to be notified when new positions become available.</a>
       </div>
 <!--       <div class="hc-container-subtitle" style="text-align: left">
         <v-row>
@@ -305,14 +305,14 @@ contact: https://docs.hdc.ntnu.no/contact
         <v-row>
           <v-col cols="12">
             <ul>
-            <li>- Cloud installations using OpenStack, Ceph, and Ubuntu linux.</li>
+            <li>- Cloud installations using OpenStack, Ceph, and Ubuntu Linux.</li>
             <li>- Data center network with spine-leaf architecture.</li>
             <li>- Infrastructure as code (IaC) with tools such as Ansible and Juju.</li>
             <li>- Monitoring and alerting with Prometheus and Grafana.</li>
             <li>- Key management using Vault.</li>
             <li>- Gitlab for version control, issue tracking, and CI/CD pipelines.</li>
             <li>- Flask API services (Python) on the backend.</li>
-            <li>- Vue (Javascript and Typescript) on the frontend.</li>
+            <li>- Vue (JavaScript and Typescript) on the frontend.</li>
             <li>- Compliance with ISO-standards for quality, security and privacy.</li>
             </ul>
             <br><strong><a href="https://docs.hdc.ntnu.no/">See our documentation pages for info on our services >></a></strong>
@@ -562,7 +562,7 @@ contact: https://docs.hdc.ntnu.no/contact
             </ul><br>NTNU International Researcher Support (NIRS) offers counseling services for administrative staff:<br><br>
             <ul>
             <li>- <strong><a href="https://www.ntnu.edu/nirs">NTNU International Researcher Support (NIRS) >></a></strong></li>
-            </ul><br>We are happy to help so you can enjoy the Nordic lifestyle with a balanced worklife, free health care for all, paid sick leave, five weeks paid vacation and virtually free child's education.<br><br>
+            </ul><br>We are happy to help so you can enjoy the Nordic lifestyle with a balanced work-life, free health care for all, paid sick leave, five weeks paid vacation and virtually free child's education.<br><br>
             Photo: Trondheim, facing North. Åge Hojem/Trondheim Havn.
             </v-col>
           <v-col cols="12" class="v-col-sm-6">
@@ -611,7 +611,7 @@ contact: https://docs.hdc.ntnu.no/contact
             <div class="hc-container-title">
               One more thing...
             </div>
-            From time to time, we do small side quests, such as interviewing guests on our own video podcast to add interesting perspectives to the scientific debate.<br><br>The production is a full team effort where we break from our daily routines to do something fun together.<br><br><strong><a href="https://www.youtube.com/@HUNTCloud" target="_blank">More on our YouTube page >></a></strong>
+            From time to time, we do small side quests, such as interviewing guests on our own video podcast to add interesting perspectives to the scientific debate.<br><br>The production is a full team effort where we break from our daily routines to do something fun together.<br><br><strong><a href="/gallery/" target="_blank">More on our gallery page >></a></strong>
             </v-col>
          </v-row>
       </div>
