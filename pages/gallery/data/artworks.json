@@ -199,7 +199,7 @@
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad",
-      "artworks-about": ""
+      "artworks-about": "You will befriend dragons on your scientific journey."
     },
     {
       "id": "nurture-knowledge",
@@ -261,7 +261,13 @@
         "exploration"
       ],
       "usage": [
+        "We use this artwork to illustrate that:",
         "VPN access to HUNT Cloud require a unique certificate (stone)."
+      ],
+      "funFacts": [
+        "The use of ruins at the entrance to our digital world was inspired by the [sense of depth](https://en.wikipedia.org/wiki/Impression_of_depth_in_The_Lord_of_the_Rings) in J.R.R. Tolkien's The Lord of the Rings. The portal hints at a rich scientific past that existed long before our explorations began.",
+        "The small hovering stone in the explorer's hand is the magic key that allows you to enter the portal.",
+        "The robot by the entrance was inspired by the [Dōsojin Statue](https://ghibli.fandom.com/wiki/D%C5%8Dsojin_Statue) from Miyazaki's film Spirited Away."
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_welcome_thumb.jpg",
       "sizes": {
@@ -278,6 +284,10 @@
         {
           "id": "guiding-lights",
           "note": "The new world may feel unfamiliar, and new explorers may need guiding lights on their first journeys."
+        },
+        {
+          "id": "robot-happy",
+          "note": "The robot welcomes new explorers into the world of data science."
         }
       ],
       "stories": [],
@@ -334,7 +344,8 @@
         "identifying and recruiting your team of helpers (keymakers) is essential to keep complex projects moving."
       ],
       "tags": [
-        "keys"
+        "keys",
+        "hand-made"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_the-keymakers_thumb.jpg",
       "sizes": {
@@ -394,7 +405,7 @@
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad",
-      "artworks-about": ""
+      "artworks-about": "High impact science is about exploring the unknown. You will meet previously unopened doors on these journeys. Unpicking the most difficult locks requires custom keys. These are often carefully crafted, blending wisdom from humanities, social sciences, technologies and administration. Helpers from these fields are your keymakers."
     },
     {
       "id": "a-fine-balance",
@@ -410,7 +421,8 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "balance"
+        "balance",
+        "hand-made"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_a-fine-balance_thumb.jpg",
       "sizes": {
@@ -810,7 +822,8 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "experiment"
+        "experiment",
+        "hand-made"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_the-experiment_thumb.jpg",
       "sizes": {
