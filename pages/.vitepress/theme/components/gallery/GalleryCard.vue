@@ -8,9 +8,10 @@ export default {
   },
   computed: {
     truncatedDescription() {
-      if (!this.artwork.description) return ''
-      if (this.artwork.description.length <= 140) return this.artwork.description
-      return this.artwork.description.substring(0, 140) + '...'
+      const text = this.artwork['artworks-about'] || this.artwork.description || ''
+      if (!text) return ''
+      if (text.length <= 140) return text
+      return text.substring(0, 140) + '...'
     },
     isScenery() {
       return this.artwork.category === 'Illustrations' && this.artwork.tags && this.artwork.tags.includes('scenery')

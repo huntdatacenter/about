@@ -362,7 +362,7 @@
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad",
-      "artworks-about": ""
+      "artworks-about": "We see scientific administrators as skilled keymakers that can open doors that would otherwise be impossible."
     },
     {
       "id": "keys-in-stock",
@@ -405,7 +405,7 @@
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad",
-      "artworks-about": "High impact science is about exploring the unknown. You will meet previously unopened doors on these journeys. Unpicking the most difficult locks requires custom keys. These are often carefully crafted, blending wisdom from humanities, social sciences, technologies and administration. Helpers from these fields are your keymakers."
+      "artworks-about": ""
     },
     {
       "id": "a-fine-balance",
@@ -424,6 +424,10 @@
         "balance",
         "hand-made"
       ],
+      "usage": [
+        "We use this artwork to illustrate that:",
+        "the need for a fine balance between freedom and control in secure processing environments."
+      ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_a-fine-balance_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_full.jpg",
@@ -433,7 +437,7 @@
       },
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad",
-      "artworks-about": ""
+      "artworks-about": "It's important to carefully balance freedom and control in secure processing environments. Too much control and scientific production may suffer. Too much freedom and critical trust may be lost."
     },
     {
       "id": "computational-power",
