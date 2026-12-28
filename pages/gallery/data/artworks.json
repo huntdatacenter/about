@@ -749,6 +749,36 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "data-leakage",
+      "artworkId": "hcc-artwork35",
+      "title": "Data leakage",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "A broken glass bottle on its side with pink liquid spilling through jagged cracks, surrounded by scattered fragments.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "bottle",
+        "glass",
+        "spill",
+        "broken"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_data-leakage_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_data-leakage_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_data-leakage_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_data-leakage_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_data-leakage_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "post",
       "artworkId": "hcc-artwork20",
       "title": "Post",
