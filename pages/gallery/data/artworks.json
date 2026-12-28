@@ -13,7 +13,9 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2021",
       "version": "1.0",
-      "tags": [],
+      "tags": [
+        "emotion"
+      ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_that-feeling_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_full.jpg",
@@ -45,6 +47,10 @@
         {
           "id": "moral-compass",
           "note": "Moral compass in place, strategic top layer under development."
+        },
+        {
+          "id": "collaboration",
+          "note": "Working together brings new feelings."
         }
       ],
       "stories": [],
