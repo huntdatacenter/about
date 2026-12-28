@@ -631,6 +631,35 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "journal",
+      "artworkId": "hcc-artwork21",
+      "title": "Journal",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "An open journal displaying botanical sketches with pressed oak leaves and handwritten notes alongside three closed field notebooks.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "journal",
+        "notebook",
+        "botany"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_journal_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_journal_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_journal_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_journal_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_journal_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "post",
       "artworkId": "hcc-artwork20",
       "title": "Post",
