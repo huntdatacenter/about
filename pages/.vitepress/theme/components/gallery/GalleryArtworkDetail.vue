@@ -16,6 +16,7 @@ interface Artwork {
   alt: string
   reflections: string
   stories: string[]
+  funFacts?: string[]
   creator: string
   creatorLink: string
   license: string
@@ -59,6 +60,9 @@ export default {
     },
     hasReflections(): boolean {
       return !!(this.artwork.reflections && this.artwork.reflections.length > 0)
+    },
+    hasFunFacts(): boolean {
+      return !!(this.artwork.funFacts && this.artwork.funFacts.length > 0)
     },
     hasUsage(): boolean {
       if (!this.artwork.usage) return false
@@ -254,6 +258,15 @@ export default {
           </div>
         </div>
       </div>
+    </div>
+
+    <div v-if="hasFunFacts" class="artwork-detail-section">
+      <h2 class="artwork-section-title">Fun facts</h2>
+      <ul class="artwork-fun-facts-list">
+        <li v-for="(fact, index) in artwork.funFacts" :key="index" class="artwork-fun-fact">
+          {{ fact }}
+        </li>
+      </ul>
     </div>
   </div>
 </template>
@@ -542,6 +555,18 @@ export default {
   margin: 0;
   text-transform: uppercase;
   letter-spacing: 0.5px;
+}
+
+.artwork-fun-facts-list {
+  list-style-type: disc;
+  padding-left: 20px;
+  margin: 0;
+  color: var(--vp-c-text-2);
+}
+
+.artwork-fun-fact {
+  margin-bottom: 8px;
+  line-height: 1.6;
 }
 
 @media (max-width: 719px) {
