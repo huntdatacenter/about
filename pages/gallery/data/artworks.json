@@ -128,6 +128,17 @@
       "tags": [
         "exploration"
       ],
+      "funFacts": [
+        "This illustration drew inspiration from [Fridtjof Nansen](https://en.wikipedia.org/wiki/Fridtjof_Nansen)'s expedition toward the North Pole (1893–1896). Nansen embodied the scientist-explorer archetype we admire. Trained as a zoologist, with pioneering research on the nervous system, he became a polar explorer, oceanographer, diplomat, and humanitarian. He was awarded the Nobel Peace Prize in 1922 for his humanitarian work.",
+        "This illustration drew inspiration from [Kristian Birkeland](https://en.wikipedia.org/wiki/Kristian_Birkeland) who developed the first detailed scientific explanation of the northern lights, also called aurora borealis. Besides establishing observatories on remote mountain tops, he used his scientific discoveries to build one of Norway's cornerstone industrial companies (Norsk Hydro).",
+        "This illustration drew inspiration from [Waldemar Brøgger](https://en.wikipedia.org/wiki/Waldemar_Christofer_Br%C3%B8gger), a scientist who wrote a famous biography of Fridtjof Nansen while he was away on the Fram expedition. His work helped shape the cultural narrative of Norwegian exploration and national identity. He later became the first rector of the University of Oslo, and initiated the renovation of Nidarosdomen here in Trondheim."
+      ],
+      "usage": [
+        "We use this artwork to illustrate that:",
+        "science is about exploring the unknown.",
+        "young scientists need courage to meet uncharted areas in ethics, security and privacy (and a strong moral compass).",
+        "scientific explorations may lead to innovations and business developments (cf. Birkeland below)."
+      ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-your-true-north_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_full.jpg",
@@ -162,7 +173,17 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.2",
-      "tags": [],
+      "tags": [
+        "exploration",
+        "dragon"
+      ],
+      "funFacts": [
+        "The title Here Be Dragons was inspired by the [Hunt-Lenox Globe](https://en.wikipedia.org/wiki/Here_be_dragons) (1508). This is one of the earliest surviving terrestrial globes and the only known historical use of the phrase HIC SVNT DRACONES. Earlier mapmakers often depicted sea serpents, monsters, and mythical beasts in dangerous or uncharted waters and lands. We like this image of obstacles you may encounter, and will need to befriend, on your scientific journey."
+      ],
+      "usage": [
+        "We use this artwork to illustrate that:",
+        "scientists may encounter difficult challenges that they will need to befriend."
+      ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_here-be-dragons_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_full.jpg",
@@ -173,7 +194,7 @@
       "related": [
         {
           "id": "nurture-knowledge",
-          "note": "Guardians of the ancient knowledge hidden in our data."
+          "note": "After you have befriended dragons, you are expected to come back and inspire the next generation with your stories and expertise."
         }
       ],
       "stories": [],
@@ -221,7 +242,7 @@
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad",
-      "artworks-about": ""
+      "artworks-about": "Knowledge connects us across time and generations. After a lifetime of exploration and scientific adventure, older scientists are expected to inspire and mentor the next generation by sharing their stories and expertise."
     },
     {
       "id": "welcome",
