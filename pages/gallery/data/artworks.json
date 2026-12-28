@@ -80,10 +80,10 @@
       "version": "1.1",
       "usage": [
         "We use this artwork to illustrate that, we see our scientists as explorers:",
-        "Their new world looks kind of familiar (grass, trees, clouds) and kind of different (floating islands, pink clouds, day/night sky at the same time). Both scientists, scientific coordinators and scientific leaders should expect to spend some time to know their new world well.",
+        "Their new world looks kind of familiar (grass, trees, clouds) and kind of different (floating islands, pink clouds, day/night sky at the same time). Both scientists, scientific administrators and scientific leaders should expect to spend some time to know their new world well.",
         "We see data spaces as floating islands up in the sky, and that getting a new data space is for us a bit like getting your own island. This is the place where you establish and organize your labs and scientific activities.",
         "We see labs as buildings on the floating islands. You can have one to many such buildings (labs) on your data space.",
-        "Ideas travel between labs and data spaces with a little help from scientific coordinators and our cloud community (illustrated with flower seeds in the lower left corner)."
+        "Ideas travel between labs and data spaces with a little help from scientific administrators and our cloud community (illustrated with flower seeds in the lower left corner)."
       ],
       "funFacts": [
         "This was our first scenery illustration that set the mood and feeling for those that followed."
@@ -193,7 +193,8 @@
         "we all lean on a tree of knowledge that was planted long before us."
       ],
       "tags": [
-        "knowledge"
+        "knowledge",
+        "floating islands"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_nurture-knowledge_thumb.jpg",
       "sizes": {
@@ -950,7 +951,8 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "exploration"
+        "exploration",
+        "floating islands"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_soria-moria_thumb.jpg",
       "sizes": {
