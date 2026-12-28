@@ -8,7 +8,9 @@ export default {
   },
   computed: {
     truncatedDescription() {
-      const text = this.artwork['artworks-about'] || this.artwork.description || ''
+      const text = 'artworks-about' in this.artwork
+        ? this.artwork['artworks-about']
+        : (this.artwork.description || '')
       if (!text) return ''
       if (text.length <= 140) return text
       return text.substring(0, 140) + '...'
