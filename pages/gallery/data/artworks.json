@@ -381,14 +381,16 @@
       "title": "A fine balance",
       "category": "Illustrations",
       "subcategory": "Objects",
-      "description": "",
-      "alt": "",
+      "description": "An ornate golden balance scale with a twisted column and curved arms holds two empty pans suspended by chains.",
+      "alt": "An ornate golden balance scale with a twisted column and curved arms holds two empty pans suspended by chains.",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.0",
-      "tags": [],
+      "tags": [
+        "balance"
+      ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_a-fine-balance_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_full.jpg",
