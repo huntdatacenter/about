@@ -582,7 +582,8 @@ export default {
 }
 
 .artwork-fun-fact-link:hover {
-  text-decoration: underline;
+  opacity: 0.8;
+  text-decoration: none;
 }
 
 @media (max-width: 719px) {
