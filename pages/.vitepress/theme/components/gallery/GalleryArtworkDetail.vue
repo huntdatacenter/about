@@ -90,12 +90,12 @@ export default {
       window.location.href = currentUrl.toString()
     },
     linkify(text: string): string {
-      // Convert markdown links [text](url) to HTML anchor tags
+      // Only support markdown links [text](url) - no bare URL auto-linking
+      // to avoid corrupting HTML that contains URLs in attributes
       const mdLinkPattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g
-      text = text.replace(mdLinkPattern, (_, linkText, url) => `<a href="${url}" target="_blank" rel="noopener noreferrer" class="artwork-fun-fact-link">${linkText}</a>`)
-      // Also auto-link bare URLs
-      const urlPattern = /https?:\/\/[^\s)]+/g
-      return text.replace(urlPattern, (url) => `<a href="${url}" target="_blank" rel="noopener noreferrer" class="artwork-fun-fact-link">${url}</a>`)
+      return text.replace(mdLinkPattern, (_, linkText, url) =>
+        `<a href="${url}" target="_blank" rel="noopener noreferrer" class="artwork-fun-fact-link">${linkText}</a>`
+      )
     },
   },
 }
