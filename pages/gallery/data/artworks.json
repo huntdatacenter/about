@@ -660,6 +660,36 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "collaboration",
+      "artworkId": "hcc-artwork27",
+      "title": "Collaboration",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "Two colored pencils on opposite corners of a paper filled with mechanical sketches and handwritten red and black annotations, embodying collaborative drafting and refinement.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2025",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "collaboration",
+        "mechanical",
+        "sketch",
+        "engineering"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_collaboration_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_collaboration_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_collaboration_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_collaboration_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_collaboration_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "post",
       "artworkId": "hcc-artwork20",
       "title": "Post",
