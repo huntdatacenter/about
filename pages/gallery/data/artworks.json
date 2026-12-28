@@ -14,7 +14,6 @@
       "year": "2021",
       "version": "1.0",
       "tags": [
-        "character",
         "feeling"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_that-feeling_thumb.jpg",
@@ -25,12 +24,30 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_xsmall.jpg"
       },
       "related": [
-        { "id": "bottle-of-knowledge", "note": "New knowledge is the goal of our explorations." },
-        { "id": "bottles-of-data", "note": "Data is the raw material that we use to distill knowledge." },
-        { "id": "keys-in-stock", "note": "Many doors can be opened with already pre-made keys." },
-        { "id": "computational-power", "note": "We build machines for our explorations. Here's a spare part in the book shelf." },
-        { "id": "welcome", "note": "Holding the stone that let you into the world of data science." },
-        { "id": "moral-compass", "note": "Moral compass in place, strategic top layer under development." }
+        {
+          "id": "bottle-of-knowledge",
+          "note": "New knowledge is the goal of our explorations."
+        },
+        {
+          "id": "bottles-of-data",
+          "note": "Data is the raw material that we use to distill knowledge."
+        },
+        {
+          "id": "keys-in-stock",
+          "note": "Many doors can be opened with already pre-made keys."
+        },
+        {
+          "id": "computational-power",
+          "note": "We build machines for our explorations. Here's a spare part in the book shelf."
+        },
+        {
+          "id": "welcome",
+          "note": "Holding the stone that let you into the world of data science."
+        },
+        {
+          "id": "moral-compass",
+          "note": "Moral compass in place, strategic top layer under development."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -56,7 +73,6 @@
         "Ideas travel between labs and data spaces with a little help from scientific coordinators and our cloud community (illustrated with flower seeds in the lower left corner)."
       ],
       "tags": [
-        "scenery",
         "explore",
         "new-world"
       ],
@@ -68,7 +84,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-the-new-world_xsmall.jpg"
       },
       "related": [
-        { "id": "explore-your-true-north", "note": "Deeper into the unknown corners of science." }
+        {
+          "id": "explore-your-true-north",
+          "note": "Deeper into the unknown corners of science."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -87,7 +106,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "scenery",
         "explore",
         "unknown"
       ],
@@ -99,8 +117,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_xsmall.jpg"
       },
       "related": [
-        { "id": "explore-the-new-world", "note": "First steps into a new world waiting to be explored." },
-        { "id": "moral-compass", "note": "Trust your moral compass when navigating uncharted scientific territory." }
+        {
+          "id": "explore-the-new-world",
+          "note": "First steps into a new world waiting to be explored."
+        },
+        {
+          "id": "moral-compass",
+          "note": "Trust your moral compass when navigating uncharted scientific territory."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -119,7 +143,6 @@
       "year": "2023",
       "version": "1.2",
       "tags": [
-        "scenery",
         "dragons"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_here-be-dragons_thumb.jpg",
@@ -130,7 +153,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_xsmall.jpg"
       },
       "related": [
-        { "id": "nurture-knowledge", "note": "Guardians of the ancient knowledge hidden in our data." }
+        {
+          "id": "nurture-knowledge",
+          "note": "Guardians of the ancient knowledge hidden in our data."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -154,7 +180,6 @@
         "we all lean on a tree of knowledge that was planted long before us."
       ],
       "tags": [
-        "scenery",
         "knowledge",
         "tree"
       ],
@@ -166,8 +191,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_nurture-knowledge_xsmall.jpg"
       },
       "related": [
-        { "id": "here-be-dragons", "note": "Young scientists are expected to go out and explore the world, and then return to nurture the next generation." },
-        { "id": "senior-guidance", "note": "Experienced mentors cultivate the roots of knowledge." }
+        {
+          "id": "here-be-dragons",
+          "note": "Young scientists are expected to go out and explore the world, and then return to nurture the next generation."
+        },
+        {
+          "id": "senior-guidance",
+          "note": "Experienced mentors cultivate the roots of knowledge."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -186,7 +217,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "scenery",
         "portal",
         "welcome",
         "woods",
@@ -203,8 +233,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_welcome_xsmall.jpg"
       },
       "related": [
-        { "id": "that-feeling", "note": "Holding tight on the magic stone that let you into the fascinating world of data science." },
-        { "id": "guiding-lights", "note": "The new world may feel unfamiliar, and new explorers may need guiding lights on their first journeys." }
+        {
+          "id": "that-feeling",
+          "note": "Holding tight on the magic stone that let you into the fascinating world of data science."
+        },
+        {
+          "id": "guiding-lights",
+          "note": "The new world may feel unfamiliar, and new explorers may need guiding lights on their first journeys."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -223,7 +259,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "development",
         "tactical"
       ],
@@ -260,7 +295,6 @@
         "identifying and recruiting your team of helpers (keymakers) is essential to keep complex projects moving."
       ],
       "tags": [
-        "objects",
         "keys",
         "keymakers"
       ],
@@ -272,7 +306,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-keymakers_xsmall.jpg"
       },
       "related": [
-        { "id": "keys-in-stock", "note": "Many keys have already been crafted for known doors and are ready to be used at your disposal." }
+        {
+          "id": "keys-in-stock",
+          "note": "Many keys have already been crafted for known doors and are ready to be used at your disposal."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -297,7 +334,6 @@
         "our goal is to make all stock solutions available to all users as soon as possible to elevate activities for as many of you as possible."
       ],
       "tags": [
-        "objects",
         "keys",
         "stock"
       ],
@@ -309,8 +345,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_keys-in-stock_xsmall.jpg"
       },
       "related": [
-        { "id": "the-keymakers", "note": "When you face a truly novel challenge, scientific administrators need to craft a custom key." },
-        { "id": "that-feeling", "note": "That satisfying feeling when the right key unlocks the door." }
+        {
+          "id": "the-keymakers",
+          "note": "When you face a truly novel challenge, scientific administrators need to craft a custom key."
+        },
+        {
+          "id": "that-feeling",
+          "note": "That satisfying feeling when the right key unlocks the door."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -329,7 +371,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "balance"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_a-fine-balance_thumb.jpg",
@@ -356,7 +397,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "computational",
         "power"
       ],
@@ -368,7 +408,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_computational-power_xsmall.jpg"
       },
       "related": [
-        { "id": "that-feeling", "note": "That electrifying feeling when your computations finally reveal the pattern." }
+        {
+          "id": "that-feeling",
+          "note": "That electrifying feeling when your computations finally reveal the pattern."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -394,7 +437,6 @@
         "that data differ qualitatively from oil and gold, for example in duration and monetization, although some are partly similar (needs refinements, end products holds high value)."
       ],
       "tags": [
-        "objects",
         "knowledge",
         "bottle"
       ],
@@ -406,8 +448,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottle-of-knowledge_xsmall.jpg"
       },
       "related": [
-        { "id": "bottles-of-data", "note": "A variation showing multiple bottles representing different datasets." },
-        { "id": "that-feeling", "note": "That feeling, when you finally managed to destill knowledge from your data." }
+        {
+          "id": "bottles-of-data",
+          "note": "A variation showing multiple bottles representing different datasets."
+        },
+        {
+          "id": "that-feeling",
+          "note": "That feeling, when you finally managed to destill knowledge from your data."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -426,7 +474,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "data",
         "bottles"
       ],
@@ -438,8 +485,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_bottles-of-data_xsmall.jpg"
       },
       "related": [
-        { "id": "bottle-of-knowledge", "note": "Knowledge is carefully distilled from data." },
-        { "id": "chest-for-data-transport", "note": "A sturdy chest built for securely shipping your data." }
+        {
+          "id": "bottle-of-knowledge",
+          "note": "Knowledge is carefully distilled from data."
+        },
+        {
+          "id": "chest-for-data-transport",
+          "note": "A sturdy chest built for securely shipping your data."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -458,7 +511,6 @@
       "year": "2023",
       "version": "1.1",
       "tags": [
-        "objects",
         "data",
         "transport",
         "chest"
@@ -471,7 +523,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_chest-for-data-transport_xsmall.jpg"
       },
       "related": [
-        { "id": "bottles-of-data", "note": "An alternative way to safely store and move data around." }
+        {
+          "id": "bottles-of-data",
+          "note": "An alternative way to safely store and move data around."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -490,7 +545,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "compass",
         "moral"
       ],
@@ -506,9 +560,18 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_moral-compass_xsmall.jpg"
       },
       "related": [
-        { "id": "senior-guidance", "note": "Experienced leaders who help you navigate with your compass." },
-        { "id": "explore-your-true-north", "note": "Exploring uncharted territories requires a strong moral compass." },
-        { "id": "that-feeling", "note": "Your moral compass evolve with time and experience." }
+        {
+          "id": "senior-guidance",
+          "note": "Experienced leaders who help you navigate with your compass."
+        },
+        {
+          "id": "explore-your-true-north",
+          "note": "Exploring uncharted territories requires a strong moral compass."
+        },
+        {
+          "id": "that-feeling",
+          "note": "Your moral compass evolve with time and experience."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -527,7 +590,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "anniversary",
         "cake"
       ],
@@ -555,7 +617,6 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "objects",
         "communication",
         "pen",
         "letter",
@@ -586,7 +647,6 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "objects",
         "hygiene",
         "sink",
         "infrastructure"
@@ -615,7 +675,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "objects",
         "tactical",
         "planning",
         "target"
@@ -644,7 +703,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "journal",
         "notebook",
         "botany"
@@ -673,7 +731,6 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "objects",
         "collaboration",
         "mechanical",
         "sketch",
@@ -703,7 +760,6 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "objects",
         "teaching",
         "chemistry",
         "science",
@@ -733,7 +789,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "objects",
         "experiment",
         "machine",
         "apparatus"
@@ -762,7 +817,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "objects",
         "bottle",
         "glass",
         "spill",
@@ -792,7 +846,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "objects",
         "mailbox",
         "post",
         "communication"
@@ -821,7 +874,6 @@
       "year": "2023",
       "version": "1.1",
       "tags": [
-        "objects",
         "waffle",
         "dialogues"
       ],
@@ -849,7 +901,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "character",
         "guidance"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_senior-guidance_thumb.jpg",
@@ -860,8 +911,14 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_senior-guidance_xsmall.jpg"
       },
       "related": [
-        { "id": "moral-compass", "note": "A moral compass to guide your scientific journey." },
-        { "id": "nurture-knowledge", "note": "Seniors who help nurture the tree of knowledge in our data science garden." }
+        {
+          "id": "moral-compass",
+          "note": "A moral compass to guide your scientific journey."
+        },
+        {
+          "id": "nurture-knowledge",
+          "note": "Seniors who help nurture the tree of knowledge in our data science garden."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -882,7 +939,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "scenery",
         "guiding",
         "lights"
       ],
@@ -908,7 +964,6 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "scenery",
         "dream",
         "telescope"
       ],
@@ -936,7 +991,6 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "scenery",
         "exploration",
         "soria-moria"
       ],
@@ -948,7 +1002,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_soria-moria_xsmall.jpg"
       },
       "related": [
-        { "id": "lighthouse-in-the-sky", "note": "On the way to Soria Moria?" }
+        {
+          "id": "lighthouse-in-the-sky",
+          "note": "On the way to Soria Moria?"
+        }
       ],
       "stories": [],
       "funFacts": [
@@ -971,7 +1028,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "character",
         "robot"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-neutral-blue_thumb.jpg",
@@ -982,7 +1038,9 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-blue_xsmall.jpg"
       },
       "related": [
-        { "id": "robot-neutral-yellow" }
+        {
+          "id": "robot-neutral-yellow"
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -1001,7 +1059,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "character",
         "robot"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-sad_thumb.jpg",
@@ -1012,7 +1069,9 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-sad_xsmall.jpg"
       },
       "related": [
-        { "id": "robot-happy" }
+        {
+          "id": "robot-happy"
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -1031,7 +1090,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "character",
         "robot"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-happy_thumb.jpg",
@@ -1042,7 +1100,9 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-happy_xsmall.jpg"
       },
       "related": [
-        { "id": "robot-sad" }
+        {
+          "id": "robot-sad"
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -1061,7 +1121,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "character",
         "robot"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_robot-neutral-yellow_thumb.jpg",
@@ -1072,7 +1131,9 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_robot-neutral-yellow_xsmall.jpg"
       },
       "related": [
-        { "id": "robot-neutral-blue" }
+        {
+          "id": "robot-neutral-blue"
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -1091,7 +1152,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "scenery",
         "clouds",
         "exploration",
         "light",
@@ -1106,7 +1166,10 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_lighthouse-in-the-sky_xsmall.jpg"
       },
       "related": [
-        { "id": "soria-moria", "note": "On the way to new knowledge." }
+        {
+          "id": "soria-moria",
+          "note": "On the way to new knowledge."
+        }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -1125,7 +1188,6 @@
       "year": "2026",
       "version": "1.0",
       "tags": [
-        "people-behind-the-science",
         "portrait"
       ],
       "thumbnail": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png",
@@ -1151,7 +1213,6 @@
       "year": "2026",
       "version": "1.0",
       "tags": [
-        "people-behind-the-science",
         "portrait"
       ],
       "thumbnail": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png",
