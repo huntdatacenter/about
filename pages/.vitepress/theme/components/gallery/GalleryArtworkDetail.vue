@@ -576,19 +576,22 @@ export default {
   line-height: 1.6;
 }
 
-.artwork-fun-fact-link {
-  color: var(--ntnu-blue);
-  text-decoration: none;
-}
-
-.artwork-fun-fact-link:hover {
-  opacity: 0.8;
-  text-decoration: none;
-}
-
 @media (max-width: 719px) {
   .artwork-related-grid {
     grid-template-columns: 1fr;
   }
+}
+</style>
+
+<style>
+/* Global: v-html content does not receive scoped data attributes */
+.artwork-fun-fact-link {
+  color: var(--ntnu-blue);
+  text-decoration: none !important;
+}
+
+.artwork-fun-fact-link:hover {
+  opacity: 0.8;
+  text-decoration: none !important;
 }
 </style>
