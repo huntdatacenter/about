@@ -89,6 +89,14 @@ export default {
       currentUrl.searchParams.set('artwork', id)
       window.location.href = currentUrl.toString()
     },
+    linkify(text: string): string {
+      // Convert markdown links [text](url) to HTML anchor tags
+      const mdLinkPattern = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g
+      text = text.replace(mdLinkPattern, (_, linkText, url) => `<a href="${url}" target="_blank" rel="noopener noreferrer" class="artwork-fun-fact-link">${linkText}</a>`)
+      // Also auto-link bare URLs
+      const urlPattern = /https?:\/\/[^\s)]+/g
+      return text.replace(urlPattern, (url) => `<a href="${url}" target="_blank" rel="noopener noreferrer" class="artwork-fun-fact-link">${url}</a>`)
+    },
   },
 }
 </script>
@@ -263,8 +271,7 @@ export default {
     <div v-if="hasFunFacts" class="artwork-detail-section">
       <h2 class="artwork-section-title">Fun facts</h2>
       <ul class="artwork-fun-facts-list">
-        <li v-for="(fact, index) in artwork.funFacts" :key="index" class="artwork-fun-fact">
-          {{ fact }}
+        <li v-for="(fact, index) in artwork.funFacts" :key="index" class="artwork-fun-fact" v-html="linkify(fact)">
         </li>
       </ul>
     </div>
@@ -567,6 +574,15 @@ export default {
 .artwork-fun-fact {
   margin-bottom: 8px;
   line-height: 1.6;
+}
+
+.artwork-fun-fact-link {
+  color: var(--ntnu-blue);
+  text-decoration: none;
+}
+
+.artwork-fun-fact-link:hover {
+  text-decoration: underline;
 }
 
 @media (max-width: 719px) {
