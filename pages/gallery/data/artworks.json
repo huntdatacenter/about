@@ -13,9 +13,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2021",
       "version": "1.0",
-      "tags": [
-        "feeling"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_that-feeling_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_full.jpg",
@@ -73,8 +71,7 @@
         "Ideas travel between labs and data spaces with a little help from scientific coordinators and our cloud community (illustrated with flower seeds in the lower left corner)."
       ],
       "tags": [
-        "explore",
-        "new-world"
+        "exploration"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-the-new-world_thumb.jpg",
       "sizes": {
@@ -106,8 +103,7 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "explore",
-        "unknown"
+        "exploration"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_explore-your-true-north_thumb.jpg",
       "sizes": {
@@ -142,9 +138,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.2",
-      "tags": [
-        "dragons"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_here-be-dragons_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_here-be-dragons_full.jpg",
@@ -180,8 +174,7 @@
         "we all lean on a tree of knowledge that was planted long before us."
       ],
       "tags": [
-        "knowledge",
-        "tree"
+        "knowledge"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_nurture-knowledge_thumb.jpg",
       "sizes": {
@@ -217,9 +210,6 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "portal",
-        "welcome",
-        "woods",
         "exploration"
       ],
       "usage": [
@@ -259,7 +249,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "development",
         "tactical"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_tactical-development_thumb.jpg",
@@ -295,8 +284,7 @@
         "identifying and recruiting your team of helpers (keymakers) is essential to keep complex projects moving."
       ],
       "tags": [
-        "keys",
-        "keymakers"
+        "keys"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_the-keymakers_thumb.jpg",
       "sizes": {
@@ -334,8 +322,7 @@
         "our goal is to make all stock solutions available to all users as soon as possible to elevate activities for as many of you as possible."
       ],
       "tags": [
-        "keys",
-        "stock"
+        "keys"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_keys-in-stock_thumb.jpg",
       "sizes": {
@@ -370,9 +357,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.0",
-      "tags": [
-        "balance"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_a-fine-balance_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_full.jpg",
@@ -396,10 +381,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.0",
-      "tags": [
-        "computational",
-        "power"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_computational-power_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_computational-power_full.jpg",
@@ -474,8 +456,8 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "data",
-        "bottles"
+        "bottle",
+        "data"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_bottles-of-data_thumb.jpg",
       "sizes": {
@@ -511,9 +493,7 @@
       "year": "2023",
       "version": "1.1",
       "tags": [
-        "data",
-        "transport",
-        "chest"
+        "data"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_chest-for-data-transport_thumb.jpg",
       "sizes": {
@@ -544,10 +524,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.0",
-      "tags": [
-        "compass",
-        "moral"
-      ],
+      "tags": [],
       "usage": [
         "We use this artwork to illustrate that,",
         "your moral compass needs to be firmly anchored into your scientific activities."
@@ -589,10 +566,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.0",
-      "tags": [
-        "anniversary",
-        "cake"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_anniversary-cake_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_anniversary-cake_full.jpg",
@@ -617,11 +591,7 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "communication",
-        "pen",
-        "letter",
-        "writing",
-        "seal"
+        "communication"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_formal-communication_thumb.jpg",
       "sizes": {
@@ -646,11 +616,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2025",
       "version": "1.0",
-      "tags": [
-        "hygiene",
-        "sink",
-        "infrastructure"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_hygiene-factors_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factors_full.jpg",
@@ -675,9 +641,7 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "tactical",
-        "planning",
-        "target"
+        "tactical"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_tactical-planning_thumb.jpg",
       "sizes": {
@@ -702,11 +666,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.0",
-      "tags": [
-        "journal",
-        "notebook",
-        "botany"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_journal_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_journal_full.jpg",
@@ -731,10 +691,7 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "collaboration",
-        "mechanical",
-        "sketch",
-        "engineering"
+        "collaboration"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_collaboration_thumb.jpg",
       "sizes": {
@@ -760,10 +717,7 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "teaching",
-        "chemistry",
-        "science",
-        "laboratory"
+        "teaching"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_teaching_thumb.jpg",
       "sizes": {
@@ -789,9 +743,7 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "experiment",
-        "machine",
-        "apparatus"
+        "experiment"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_the-experiment_thumb.jpg",
       "sizes": {
@@ -817,10 +769,7 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "bottle",
-        "glass",
-        "spill",
-        "broken"
+        "bottle"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_data-leakage_thumb.jpg",
       "sizes": {
@@ -846,8 +795,6 @@
       "year": "2023",
       "version": "1.0",
       "tags": [
-        "mailbox",
-        "post",
         "communication"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_post_thumb.jpg",
@@ -873,10 +820,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2023",
       "version": "1.1",
-      "tags": [
-        "waffle",
-        "dialogues"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_waffle-dialogues_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_waffle-dialogues_full.jpg",
@@ -939,8 +883,7 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "guiding",
-        "lights"
+        "guidance"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_guiding-lights_thumb.jpg",
       "sizes": {
@@ -963,10 +906,7 @@
       "license": "CC BY-NC-ND 4.0",
       "year": "2025",
       "version": "1.0",
-      "tags": [
-        "dream",
-        "telescope"
-      ],
+      "tags": [],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_dream-big_thumb.jpg",
       "sizes": {
         "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_full.jpg",
@@ -991,8 +931,7 @@
       "year": "2025",
       "version": "1.0",
       "tags": [
-        "exploration",
-        "soria-moria"
+        "exploration"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_soria-moria_thumb.jpg",
       "sizes": {
@@ -1152,11 +1091,7 @@
       "year": "2024",
       "version": "1.0",
       "tags": [
-        "clouds",
-        "exploration",
-        "light",
-        "imagineering",
-        "hunt"
+        "exploration"
       ],
       "thumbnail": "/gallery/thumbnails/hunt-cloud_lighthouse-in-the-sky_thumb.jpg",
       "sizes": {
