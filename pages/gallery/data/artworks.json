@@ -720,6 +720,35 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "the-experiment",
+      "artworkId": "hcc-artwork29",
+      "title": "The experiment",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "A fantastical mechanical apparatus built from available parts, with an unconventional clock face using symbolic lettering, a coiled data conduit on top, glass vials containing distilled yellow knowledge, a glowing viewport showing swirling cosmic light, and mechanical counter readouts, all mounted on articulated mechanical legs.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "experiment",
+        "machine",
+        "apparatus"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_the-experiment_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-experiment_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-experiment_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-experiment_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-experiment_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "post",
       "artworkId": "hcc-artwork20",
       "title": "Post",
