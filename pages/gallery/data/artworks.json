@@ -514,13 +514,13 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "ten-year-anniversary-cake",
+      "id": "anniversary-cake",
       "artworkId": "hcc-artwork16",
-      "title": "Ten year anniversary cake",
+      "title": "Anniversary cake",
       "category": "Illustrations",
       "subcategory": "Objects",
       "description": "HUNT Cloud celebrated its 10th year of cloud services for sensitive data in 2023, and here's our birthday cake.",
-      "alt": "Ten year with technology and trust",
+      "alt": "A celebratory cake commemorating years of cloud services for sensitive data.",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
       "license": "CC BY-NC-ND 4.0",
@@ -531,12 +531,12 @@
         "anniversary",
         "cake"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_ten-year-anniversary-cake_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_anniversary-cake_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_ten-year-anniversary-cake_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_anniversary-cake_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_anniversary-cake_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_anniversary-cake_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_anniversary-cake_xsmall.jpg"
       },
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -602,9 +602,9 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "tactical-darts",
+      "id": "tactical-planning",
       "artworkId": "hcc-artwork19",
-      "title": "Tactical darts",
+      "title": "Tactical planning",
       "category": "Illustrations",
       "subcategory": "Objects",
       "description": "",
@@ -617,23 +617,23 @@
       "tags": [
         "objects",
         "tactical",
-        "darts",
+        "planning",
         "target"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_tactical-darts_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_tactical-planning_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-planning_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-planning_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-planning_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-planning_xsmall.jpg"
       },
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "contact-us",
+      "id": "post",
       "artworkId": "hcc-artwork20",
-      "title": "Contact us",
+      "title": "Post",
       "category": "Illustrations",
       "subcategory": "Objects",
       "description": "",
@@ -649,12 +649,12 @@
         "post",
         "communication"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_contact-us_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_post_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_post_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_post_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_post_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_post_xsmall.jpg"
       },
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
