@@ -690,6 +690,36 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "teaching",
+      "artworkId": "hcc-artwork28",
+      "title": "Teaching",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "An opened wooden case with red velvet lining containing glass bottles with colored liquids, small corked vials, test tubes, a brass Bunsen burner, a ring stand, and a journal with papers and a dropper.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2025",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "teaching",
+        "chemistry",
+        "science",
+        "laboratory"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_teaching_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_teaching_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_teaching_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_teaching_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_teaching_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "post",
       "artworkId": "hcc-artwork20",
       "title": "Post",
