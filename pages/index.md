@@ -103,7 +103,7 @@ contact: https://docs.hdc.ntnu.no/contact
       </div>
       <div class="hc-cards">
         <CardElement title="Documentation" href="https://docs.hdc.ntnu.no/" image="/img/docs_500px.png" text="We hold an extensive body of user documentation and &quot;how-to&quot; guides for our services. The documentation is divided in three sections aimed at scientists, administrators and organizations."/>
-        <CardElement title="Service desk" image="/img/service_desk_500px.png" href="" text="&quot;Click the blue button to order&quot;. Our service desk provides an extensive list of pre-defined orders to ensure quick responses and predictable deliveries. This makes it easy to adjust your lab throughout the project period. "/>
+        <CardElement title="Service desk" image="/img/service_desk_500px.png" href="https://docs.hdc.ntnu.no/do-science/service-desk/" text="&quot;Click the blue button to order&quot;. Our service desk provides an extensive list of pre-defined orders to ensure quick responses and predictable deliveries. This makes it easy to adjust your lab throughout the project period. "/>
         <CardElement title="Chat" image="/img/guiding_lights_500px.jpg" href="" text="Quick clarifications are sometimes the best way forward to ensure flow. We provide all labs with their own chat where teams can reach us for technical and administrative guidance whenever needed."/>
       </div>
     </div>
@@ -145,6 +145,26 @@ contact: https://docs.hdc.ntnu.no/contact
         <CardElement title="ISO 9001" image="/img/sbcert-iso9001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our certified quality management system provides predictable and high-quality services."/>
         <CardElement title="ISO 27001" image="/img/sbcert-iso27001.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our certified information security management system provides an extensive list of controls to protect your activities."/>
         <CardElement title="ISO 27701" image="/img/sbcert-iso27701.png" href="https://docs.hdc.ntnu.no/govern-science/compliance/" text="Our certified privacy information management system provides a global framework to protect the personal data under your control."/>
+      </div>
+    </div>
+  </div>
+
+<!----------------------------------------------->
+<!-- Block: Cost and pricing -->
+<!----------------------------------------------->
+
+  <div class="hc-block-gray hc-new-section">
+    <div class="hc-block-container">
+      <div class="hc-new-title">
+        Transparent pricing
+      </div>
+    <div class="hc-new-subtitle">
+      HUNT Cloud is part of a public university that runs these services with zero profit.<br />Transparent pricing helps you plan budgets and apply for funding with confidence.
+    </div>
+      <div class="hc-cards">
+        <CardElement title="Pay per day" href="https://docs.hdc.ntnu.no/administer-science/prices/" text="Explore our price structure to better understand what drives the cost of a lab."/>
+        <CardElement title="Price examples" href="https://docs.hdc.ntnu.no/administer-science/prices/" text="See cost example for labs of different sizes and scientific needs."/>
+        <CardElement title="Estimate cost" href="https://docs.hdc.ntnu.no/administer-science/prices/estimator/" text="Build your desired lab in our price estimator to get a detailed cost estimate."/>
       </div>
     </div>
   </div>
