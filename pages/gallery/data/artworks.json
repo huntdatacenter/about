@@ -25,11 +25,12 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_that-feeling_xsmall.jpg"
       },
       "related": [
-        { "id": "bottle-of-knowledge", "note": "Knowledge fuels the feelings that drive scientific curiosity." },
-        { "id": "bottles-of-data", "note": "Data is the raw material that feeds our scientific feelings." },
-        { "id": "keys-in-stock", "note": "When ready-made keys turn data exploration into pure joy." },
-        { "id": "computational-power", "note": "That rush when your computations finally unlock the answers." },
-        { "id": "welcome", "note": "That feeling when you step through the portal into new discoveries." }
+        { "id": "bottle-of-knowledge", "note": "New knowledge is the goal of our explorations." },
+        { "id": "bottles-of-data", "note": "Data is the raw material that we use to distill knowledge." },
+        { "id": "keys-in-stock", "note": "Many doors can be opened with already pre-made keys." },
+        { "id": "computational-power", "note": "We build machines for our explorations. Here's a spare part in the book shelf." },
+        { "id": "welcome", "note": "Holding the stone that let you into the world of data science." },
+        { "id": "moral-compass", "note": "Moral compass in place, strategic top layer under development." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -98,7 +99,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_explore-your-true-north_xsmall.jpg"
       },
       "related": [
-        { "id": "explore-the-new-world", "note": "First steps into a new world waiting to be explored." }
+        { "id": "explore-the-new-world", "note": "First steps into a new world waiting to be explored." },
+        { "id": "moral-compass", "note": "Trust your moral compass when navigating uncharted scientific territory." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -250,12 +252,12 @@
       "version": "1.0",
       "usage": [
         "We use this artwork to illustrate that,",
+        "we see scientific administrators as the driving force and orchestrators of the custom keymaking process.",
         "high-impact science on sensitive data do often explore data and methods in new ways not previously done.",
         "such innovative activities often will meet new challenges in legal, ethical and/or technological areas that have not been previously solved.",
         "flow in such projects is often dependant on new or customized solutions in legal, ethical or technological areas.",
         "other areas of humanities and social sciences such as language (e.g. choice of words) and writing (understandable across domains), art, history and cultural context (anthropology) and similar areas often are key to communicate new ideas in trustworthy ways to interested parties.",
-        "identifying and recruiting your team of helpers (keymakers) is essential to keep complex projects moving.",
-        "we see scientific coordinators as the driving force and orchestrators of the custom keymaking process."
+        "identifying and recruiting your team of helpers (keymakers) is essential to keep complex projects moving."
       ],
       "tags": [
         "objects",
@@ -270,7 +272,7 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-keymakers_xsmall.jpg"
       },
       "related": [
-        { "id": "keys-in-stock", "note": "Many keys have already been crafted for known doors and are ready to be used." }
+        { "id": "keys-in-stock", "note": "Many keys have already been crafted for known doors and are ready to be used at your disposal." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -475,9 +477,9 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "strategic-compass",
+      "id": "moral-compass",
       "artworkId": "hcc-artwork15",
-      "title": "Strategic compass",
+      "title": "Moral compass",
       "category": "Illustrations",
       "subcategory": "Objects",
       "description": "Trust enables science. Explorations in unknown terrain, often at a competitive pace, place great demands on trustworthy navigation. Ground your course over a solid moral and value-based compass, buckle up, and enjoy the ride!",
@@ -490,17 +492,23 @@
       "tags": [
         "objects",
         "compass",
-        "strategic"
+        "moral"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_strategic-compass_thumb.jpg",
+      "usage": [
+        "We use this artwork to illustrate that,",
+        "your moral compass needs to be firmly anchored into your scientific activities."
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_moral-compass_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_strategic-compass_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_moral-compass_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_moral-compass_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_moral-compass_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_moral-compass_xsmall.jpg"
       },
       "related": [
-        { "id": "senior-guidance", "note": "Experienced leaders who help you navigate with your compass." }
+        { "id": "senior-guidance", "note": "Experienced leaders who help you navigate with your compass." },
+        { "id": "explore-your-true-north", "note": "Exploring uncharted territories requires a strong moral compass." },
+        { "id": "that-feeling", "note": "Your moral compass evolve with time and experience." }
       ],
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -511,7 +519,7 @@
       "title": "Ten year anniversary cake",
       "category": "Illustrations",
       "subcategory": "Objects",
-      "description": "HUNT Cloud celebrated its 10th year of cloud services for sensitive data in 2023.",
+      "description": "HUNT Cloud celebrated its 10th year of cloud services for sensitive data in 2023, and here's our birthday cake.",
       "alt": "Ten year with technology and trust",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
@@ -565,9 +573,9 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
-      "id": "hygiene-factor",
+      "id": "hygiene-factors",
       "artworkId": "hcc-artwork18",
-      "title": "Hygiene factor",
+      "title": "Hygiene factors",
       "category": "Illustrations",
       "subcategory": "Objects",
       "description": "",
@@ -583,12 +591,12 @@
         "sink",
         "infrastructure"
       ],
-      "thumbnail": "/gallery/thumbnails/hunt-cloud_hygiene-factor_thumb.jpg",
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_hygiene-factors_thumb.jpg",
       "sizes": {
-        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_full.jpg",
-        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_medium.jpg",
-        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_small.jpg",
-        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_xsmall.jpg"
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factors_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factors_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factors_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factors_xsmall.jpg"
       },
       "stories": [],
       "creatorLink": "/people/ingunn-ferstad"
@@ -704,7 +712,7 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_senior-guidance_xsmall.jpg"
       },
       "related": [
-        { "id": "strategic-compass", "note": "A moral compass to guide your scientific journey." },
+        { "id": "moral-compass", "note": "A moral compass to guide your scientific journey." },
         { "id": "nurture-knowledge", "note": "Seniors who help nurture the tree of knowledge in our data science garden." }
       ],
       "stories": [],
