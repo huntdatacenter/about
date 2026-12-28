@@ -144,9 +144,9 @@ export default {
       <p v-if="artwork.subcategory" class="artwork-detail-subcategory">{{ artwork.subcategory }}</p>
     </div>
 
-    <div v-if="artwork.description" class="artwork-detail-section">
+    <div v-if="artwork['artworks-about']" class="artwork-detail-section">
       <h2 class="artwork-section-title">About</h2>
-      <p class="artwork-detail-description">{{ artwork.description }}</p>
+      <p class="artwork-detail-description">{{ artwork['artworks-about'] }}</p>
     </div>
 
     <div v-if="hasReflections" class="artwork-detail-section">

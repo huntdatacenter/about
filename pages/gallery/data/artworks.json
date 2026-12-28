@@ -6,7 +6,7 @@
       "title": "That feeling",
       "category": "Illustrations",
       "subcategory": "Characters",
-      "description": "That feeling, when after so much effort, you are finally ready to show the world your fresh new findings.",
+      "description": "A confident young scientist with a compass and keys at her belt leans against a cabinet filled with books and glass bottles, holding up a glowing bottle of golden distilled knowledge.",
       "alt": "A confident young scientist with a compass and keys at her belt leans against a cabinet filled with books and glass bottles, holding up a glowing bottle of golden distilled knowledge.",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
@@ -63,7 +63,8 @@
         "We use this artwork to illustrate that:",
         "new knowledge is the goal of our explorations."
       ],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": "That feeling, when after so much effort, you are finally ready to show the world your fresh new findings."
     },
     {
       "id": "explore-the-new-world",
@@ -108,7 +109,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "explore-your-true-north",
@@ -117,7 +119,7 @@
       "category": "Illustrations",
       "subcategory": "Scenery",
       "description": "A person stands on a snowy peak under shimmering curtains of blue and purple light in a dark winter sky.",
-      "alt": "",
+      "alt": "A person stands on a snowy peak under shimmering curtains of blue and purple light in a dark winter sky.",
       "reflections": "",
       "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
       "license": "CC BY-NC-ND 4.0",
@@ -144,7 +146,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "here-be-dragons",
@@ -174,7 +177,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "nurture-knowledge",
@@ -216,7 +220,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "welcome",
@@ -255,7 +260,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "tactical-development",
@@ -281,7 +287,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-development_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "the-keymakers",
@@ -322,7 +329,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "keys-in-stock",
@@ -364,7 +372,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "a-fine-balance",
@@ -388,7 +397,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_a-fine-balance_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "computational-power",
@@ -418,7 +428,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "bottle-of-knowledge",
@@ -462,7 +473,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "bottles-of-data",
@@ -499,7 +511,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "chest-for-data-transport",
@@ -531,7 +544,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "moral-compass",
@@ -573,7 +587,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "anniversary-cake",
@@ -597,7 +612,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_anniversary-cake_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "formal-communication",
@@ -623,7 +639,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_formal-communication_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "hygiene-factors",
@@ -647,7 +664,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factors_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "tactical-planning",
@@ -673,7 +691,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-planning_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "journal",
@@ -697,7 +716,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_journal_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "collaboration",
@@ -723,7 +743,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_collaboration_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "teaching",
@@ -749,7 +770,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_teaching_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "the-experiment",
@@ -775,7 +797,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_the-experiment_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "data-leakage",
@@ -801,7 +824,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_data-leakage_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "post",
@@ -827,7 +851,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_post_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "waffle-dialogues",
@@ -851,7 +876,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_waffle-dialogues_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "senior-guidance",
@@ -887,7 +913,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "guiding-lights",
@@ -913,7 +940,8 @@
         "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_medium.jpg",
         "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_small.jpg",
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_guiding-lights_xsmall.jpg"
-      }
+      },
+      "artworks-about": ""
     },
     {
       "id": "dream-big",
@@ -937,7 +965,8 @@
         "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_dream-big_xsmall.jpg"
       },
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "soria-moria",
@@ -974,7 +1003,8 @@
         "This illustration references the Norwegian painter Theodor Kittelsen's 1900 artwork [Far, far away Soria Moria Palace shimmered like Gold](https://www.nasjonalmuseet.no/en/collection/object/NG.M.00546). In Norwegian culture, this painting has become a symbol of both hope for the future and the dream of succeeding in life.",
         "Our young explorer carries a data bottle that has not yet been distilled to knowledge."
       ],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "robot-neutral-blue",
@@ -1005,7 +1035,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "robot-sad",
@@ -1036,7 +1067,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "robot-happy",
@@ -1067,7 +1099,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "robot-neutral-yellow",
@@ -1098,7 +1131,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "lighthouse-in-the-sky",
@@ -1130,7 +1164,8 @@
         }
       ],
       "stories": [],
-      "creatorLink": "/people/ingunn-ferstad"
+      "creatorLink": "/people/ingunn-ferstad",
+      "artworks-about": ""
     },
     {
       "id": "maiken-b-elvestad",
@@ -1153,7 +1188,8 @@
         "small": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png",
         "xsmall": "/gallery/thumbnails/hcc-photo1-maiken-b-elvestad.png"
       },
-      "creatorLink": "/people/magdalena-duda"
+      "creatorLink": "/people/magdalena-duda",
+      "artworks-about": ""
     },
     {
       "id": "bente-jacobsen",
@@ -1176,7 +1212,8 @@
         "small": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png",
         "xsmall": "/gallery/thumbnails/hcc-photo2-bente-jacobsen.png"
       },
-      "creatorLink": "/people/magdalena-duda"
+      "creatorLink": "/people/magdalena-duda",
+      "artworks-about": ""
     }
   ]
 }
