@@ -55,6 +55,9 @@
         }
       ],
       "stories": [],
+      "funFacts": [
+        "The bookshelf holds two foundational scientific works: [Charles Darwin's On the Origin of Species](https://en.wikipedia.org/wiki/On_the_Origin_of_Species) (1859) and [Gregor Mendel's Versuche uber Pflanzenhybriden](https://en.wikipedia.org/wiki/Experiments_on_Plant_Hybridization) (1866). These works shaped modern empirical science. Their presence here honors the centuries-long lineage from careful observation to the data science of today."
+      ],
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
