@@ -534,6 +534,124 @@
       "creatorLink": "/people/ingunn-ferstad"
     },
     {
+      "id": "formal-communication",
+      "artworkId": "hcc-artwork40",
+      "title": "Formal communication",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "A decorative blue feather quill pen in an inkwell next to a sealed envelope with a red wax seal marked HC, accompanied by sealing wax and a stamp.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2025",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "communication",
+        "pen",
+        "letter",
+        "writing",
+        "seal"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_formal-communication_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_formal-communication_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_formal-communication_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_formal-communication_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_formal-communication_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "hygiene-factor",
+      "artworkId": "hcc-artwork18",
+      "title": "Hygiene factor",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "An ornate vintage wall-mounted sink in dark metal with elaborate wrought-iron scrollwork and a decorative finial at the top.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2025",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "hygiene",
+        "sink",
+        "infrastructure"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_hygiene-factor_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_hygiene-factor_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "tactical-darts",
+      "artworkId": "hcc-artwork19",
+      "title": "Tactical darts",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "A traditional dartboard with alternating green and yellow scoring sections, red accent rings, and numbered segments around a dark metal outer rim.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2024",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "tactical",
+        "darts",
+        "target"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_tactical-darts_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_tactical-darts_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
+      "id": "contact-us",
+      "artworkId": "hcc-artwork20",
+      "title": "Contact us",
+      "category": "Illustrations",
+      "subcategory": "Objects",
+      "description": "",
+      "alt": "A classic red Norwegian post box shaped like a small house with a pointed roof, topped with a golden crown and a golden post horn emblem on the front.",
+      "reflections": "",
+      "creator": "Ingunn B. Ferstad, HUNT Cloud / NTNU",
+      "license": "CC BY-NC-ND 4.0",
+      "year": "2023",
+      "version": "1.0",
+      "tags": [
+        "objects",
+        "mailbox",
+        "post",
+        "communication"
+      ],
+      "thumbnail": "/gallery/thumbnails/hunt-cloud_contact-us_thumb.jpg",
+      "sizes": {
+        "full": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_full.jpg",
+        "medium": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_medium.jpg",
+        "small": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_small.jpg",
+        "xsmall": "https://assets.hdc.ntnu.no/assets/artworks/hunt-cloud_contact-us_xsmall.jpg"
+      },
+      "stories": [],
+      "creatorLink": "/people/ingunn-ferstad"
+    },
+    {
       "id": "waffle-dialogues",
       "artworkId": "hcc-artwork24",
       "title": "Waffle dialogues",
