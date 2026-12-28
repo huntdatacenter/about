@@ -34,7 +34,9 @@ export default {
     const params = new URLSearchParams(window.location.search)
     const artworkId = params.get('artwork')
     if (artworkId) {
-      const found = (artworksData.artworks as Artwork[]).find((a) => a.id === artworkId)
+      const found = (artworksData.artworks as Artwork[]).find(
+        (a) => a.id === artworkId || a.artworkId === artworkId
+      )
       if (found) this.detailArtwork = found
     }
   },
